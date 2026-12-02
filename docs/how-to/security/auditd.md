@@ -39,7 +39,7 @@ Examples of audit event consumers are `systemd-journald`, via the `systemd-journ
 
 | Kernel audit status | Consumers | Audit messages destination |
 |---|---|---|
-| disabled | None | No audit messages |
+| disabled | None | No audit-specific messages (AppArmor events are still logged) |
 | enabled | None | Kernel log: `dmesg`, `journalctl -k`, and `/var/log/kern.log` (rate-limited: messages can be lost) |
 | enabled | `systemd-journald-audit.socket` | Kernel log *and* systemd journal: `journalctl _TRANSPORT=audit` |
 | enabled | `auditd` | Kernel log: None; `/var/log/audit/audit.log` |
@@ -486,7 +486,7 @@ sudo auditctl --signal rotate
 To prevent anyone, including `root`, from disabling auditing or changing the audit rules while the system is running, lock the audit configuration. This sets the immutable state described in {ref}`auditd-audit-states`, and any further changes require a reboot.
 
 :::{warning}
-Load and test your rules before you lock the configuration. Once it's locked, you can only fix an incorrect rule by removing the lock configuration and rebooting.
+Load and test your rules before you lock the configuration. Once it's locked, you can only fix an incorrect rule by rebooting after applying the fix.
 :::
 
 Create the file `/etc/audit/rules.d/99-finalize.rules` with the following content:
@@ -557,7 +557,7 @@ To remove `auditd` but keep its configuration and logs:
 sudo apt remove auditd
 ```
 
-To also remove the configuration in `/etc/audit`, including any rules you added, run the following command instead.
+To also remove the configuration in `/etc/audit`, except the extra rules files you added, run the following command instead.
 
 :::{warning}
 Purging the package also deletes `/var/log/audit` and all the audit logs it contains.
