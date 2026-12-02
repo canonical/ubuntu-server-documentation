@@ -39,7 +39,7 @@ Examples of audit event consumers are `systemd-journald`, via the `systemd-journ
 
 | Kernel audit status | Consumers | Audit messages destination |
 |---|---|---|
-| disabled | None | No audit-specific messages (AppArmor events are still logged) |
+| disabled | None | Kernel log: just normal kernel events, including AppArmor messages |
 | enabled | None | Kernel log: `dmesg`, `journalctl -k`, and `/var/log/kern.log` (rate-limited: messages can be lost) |
 | enabled | `systemd-journald-audit.socket` | Kernel log *and* systemd journal: `journalctl _TRANSPORT=audit` |
 | enabled | `auditd` | Kernel log: None; `/var/log/audit/audit.log` |
