@@ -107,6 +107,21 @@ In the previous example, the user with ID `1000` ran `touch` with `sudo`: `uid=0
 
 Processes that don't come from a login, such as services started by systemd, have no login user ID. Their `auid` is `4294967295`, which `ausearch -i` shows as `unset`.
 
+### Rules
+The next section will introduce rules, which control what events are recorded. The rules are loaded into the kernel, and the kernel applies them to each event it generates. The rules can also be used to exclude events from being recorded, as described in {ref}`auditd-exclude-events`.
+
+Of particular importance is rule ordering: first match wins. Therefore the rules files should be prefixed by a number, so that the files are loaded in a predictable order. The upstream audit documentation suggests this grouping:
+
+  * 10 - Kernel and auditctl configuration
+  * 20 - Rules that could match general rules - but we want a different match (override)
+  * 30 - Main rules
+  * 40 - Optional rules
+  * 50 - Server Specific rules
+  * 70 - System local rules
+  * 90 - Finalize (immutable)
+
+For our examples, we wll use the 50- prefix for rules that are specific to our server, 20- for the exclusions, and the 99- prefix for the rule that locks the configuration.
+
 (auditd-examples)=
 ## Examples
 
