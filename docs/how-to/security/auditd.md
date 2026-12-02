@@ -74,7 +74,7 @@ Kernel auditing is in one of three states, which `sudo auditctl -s` shows in the
 (auditd-events-and-records)=
 ### Events and records
 
-A single audit event is often logged as several lines, called records. Each record has a type, and an "id" in `msg=audit(<timestamp>:<id>)` that identifies the event that the record belongs to. All records with the same identifier belong to the same event.
+A single audit event is often logged as several lines, called records. Each record has a type, and an audit event ID in `msg=audit(<timestamp>:<id>)` that identifies the event that the record belongs to. The event ID starts from 1 again after each reboot, so only the combination of timestamp and event ID is unique. All records with the same timestamp and event ID belong to the same event.
 
 For example, these records in `/var/log/audit/audit.log`, shortened here, all belong to the event `558`, which is an AppArmor denial:
 
@@ -88,7 +88,7 @@ type=PROCTITLE msg=audit(1796059637.028:558): proctitle=746F756368002F6175646974
 
 The `AVC` record describes the AppArmor decision, and the other records describe what triggered it: the system call (`SYSCALL`), the working directory (`CWD`), the file path involved (`PATH`), and the full command line, encoded in hexadecimal (`PROCTITLE`).
 
-`ausearch` shows all the records of each matching event together, and separates events with a `----` line. To show a single event, pass its serial number to the `-a` option:
+`ausearch` shows all the records of each matching event together, and separates events with a `----` line. To show a single event, pass its event ID to the `-a` option:
 
 ```{terminal}
 :copy:
