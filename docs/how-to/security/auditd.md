@@ -458,7 +458,7 @@ max_log_file_action = ROTATE
 num_logs = 5
 ```
 
-When `/var/log/audit/audit.log` reaches `max_log_file` MiB, `auditd` renames it to `audit.log.1`, renames any older logs to `audit.log.2`, `audit.log.3`, and so on, and starts a new log. It keeps `num_logs` files, including the current one, and deletes the oldest. The rotated logs aren't compressed, and `ausearch` searches them as well as the current log.
+When `/var/log/audit/audit.log` reaches `max_log_file` MiB, `auditd` renames it to `audit.log.1`, renames any older logs to `audit.log.2`, `audit.log.3`, and so on, and starts a new log. It keeps `num_logs` files, including the current one, and deletes the oldest, so with a setting of `5`, the oldest file will be `audit.log.4`. The rotated logs aren't compressed, and `ausearch` searches them as well as the current log.
 
 If you make changes to `/etc/audit/auditd.conf`, tell `auditd` to reload its configuration:
 
