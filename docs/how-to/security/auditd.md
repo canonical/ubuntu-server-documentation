@@ -112,7 +112,7 @@ The next section will introduce rules, which control what events are recorded. T
 
 Of particular importance is rule ordering: first match wins. Therefore the rules files should be prefixed by a number, so that the files are loaded in a predictable order. The upstream audit documentation suggests this grouping:
 
-  * 10 - Kernel and auditctl configuration
+  * 10 - Kernel and `auditctl` configuration
   * 20 - Rules that could match general rules - but we want a different match (override)
   * 30 - Main rules
   * 40 - Optional rules
@@ -120,7 +120,7 @@ Of particular importance is rule ordering: first match wins. Therefore the rules
   * 70 - System local rules
   * 90 - Finalize (immutable)
 
-For our examples, we wll use the 50- prefix for rules that are specific to our server, 20- for the exclusions, and the 99- prefix for the rule that locks the configuration.
+For our examples, we will use the 50- prefix for rules that are specific to our server, 20- for the exclusions, and the 99- prefix for the rule that locks the configuration.
 
 (auditd-examples)=
 ## Examples
