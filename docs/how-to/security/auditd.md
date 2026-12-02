@@ -480,6 +480,10 @@ To rotate the log immediately, regardless of its size:
 sudo auditctl --signal rotate
 ```
 
+:::{note}
+In Ubuntu 22.04 LTS, `auditctl` doesn't accept the `reload` and `rotate` keywords. Use the signal names instead: `sudo auditctl --signal HUP` to reload the configuration, and `sudo auditctl --signal USR1` to rotate the log.
+:::
+
 (auditd-lock)=
 ## Lock the audit configuration
 
