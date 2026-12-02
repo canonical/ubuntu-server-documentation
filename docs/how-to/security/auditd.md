@@ -63,7 +63,7 @@ The following concepts help you understand when events are recorded, and how to 
 Kernel auditing is in one of three states, which `sudo auditctl -s` shows in the `enabled` field:
 
 `enabled 0`
-: Disabled. The kernel still generates some of its own events, such as AppArmor events, and doesn't apply any audit rules that might be loaded.
+: Disabled. The kernel still generates some of its own events, such as AppArmor events, and doesn't apply any audit rules that might be loaded. This is the kernel default, and it can be overridden with `audit=1` in the kernel command line. A userspace program like `auditd` can enable it later during boot, though.
 
 `enabled 1`
 : Enabled. Audit events are generated normally, and subject to the loaded rules (note that rules can also be used to exclude events). `auditd` enables auditing when it starts. You can switch between `0` and `1` at any time with `sudo auditctl -e 0` and `sudo auditctl -e 1`, and loaded rules stay in place while auditing is disabled.
