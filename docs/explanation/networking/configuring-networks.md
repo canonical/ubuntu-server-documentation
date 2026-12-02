@@ -428,14 +428,14 @@ Verify the IP addresses are available on the network. From a different computer 
 :user:
 :host:
 :dir:
-ping 192.168.0.100    #configured IP addresses
+ping 192.168.2.100    #configured IP addresses
 ```
 ```{terminal}
 :copy:
 :user:
 :host:
 :dir:
-ping 192.168.0.101
+ping 192.168.2.101
 ```
 
 ## Name resolution
