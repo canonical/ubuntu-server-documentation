@@ -384,7 +384,7 @@ To exclude only some types of events, add the `msgtype` field. A rule only match
 See {manpage}`auditctl(8)` for the other fields that you can use in exclude rules.
 
 (auditd-useful-commands)=
-### Useful ausearch and aureport commands
+## Useful ausearch and aureport commands
 
 Use `ausearch` to find individual events, and `aureport` to summarize them. Both read the current and rotated audit logs. Add the `-i` option to show names instead of numeric values, such as user names instead of user IDs.
 
