@@ -7,7 +7,7 @@ myst:
 (auditd)=
 # Audit system events with auditd
 
-The Linux kernel includes an audit subsystem that records security-relevant events, such as AppArmor denials, logins, and changes to user accounts. The {manpage}`auditd(8)` daemon collects these events and processes them, and the `auditd` package provides tools to define what is recorded and to search the results.
+The Linux kernel includes an audit subsystem that records security-relevant events, such as {term}`AppArmor` denials, logins, and changes to user accounts. The {manpage}`auditd(8)` daemon collects these events and processes them, and the `auditd` package provides tools to define what is recorded and to search the results.
 
 This guide shows how to install `auditd`, where audit events are logged, and how to monitor some common account and security events.
 
@@ -26,7 +26,7 @@ sudo apt install auditd
 The `auditd` service starts automatically.
 
 :::{warning}
-Expect a large increase in logged events as soon as you install `auditd`, even though it is configured with zero rules to begin with. When it starts, `auditd` enables kernel auditing, and from then on the system records audit events. For example, every login, `sudo` command, and cron job (through PAM), and every systemd service start and stop.
+Expect a large increase in logged events as soon as you install `auditd`, even though it is configured with zero rules to begin with. When it starts, `auditd` enables kernel auditing, and from then on the system records audit events. For example, every login, `sudo` command, and cron job (through {term}`PAM`), and every systemd service start and stop.
 
 Many of these events are hardwired: they're generated regardless of the audit rules you load, so an empty rule set doesn't prevent them. To stop recording specific types of events, see {ref}`auditd-exclude-events`.
 :::
