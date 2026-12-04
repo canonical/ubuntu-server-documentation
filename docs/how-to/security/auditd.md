@@ -76,7 +76,7 @@ Kernel auditing is in one of three states, which `sudo auditctl -s` shows in the
 
 A single audit event is often logged as several lines, called records. Each record has a type, and an audit event ID in `msg=audit(<timestamp>:<id>)` that identifies the event that the record belongs to. The event ID starts from 1 again after each reboot, so only the combination of timestamp and event ID is unique. All records with the same timestamp and event ID belong to the same event.
 
-For example, these records in `/var/log/audit/audit.log`, shortened here, all belong to the event `558`, which is an AppArmor denial:
+For example, these records in `/var/log/audit/audit.log`, shortened here, all belong to the event ID `558`, which is an AppArmor denial:
 
 ```text
 type=AVC msg=audit(1796059637.028:558): apparmor="DENIED" operation="mknod" class="file" profile="/usr/sbin/chronyd" name="/auditdemo-denied" pid=7601 comm="touch" ...
