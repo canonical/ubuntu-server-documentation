@@ -376,7 +376,7 @@ To exclude all events from cron, create the file `/etc/audit/rules.d/20-exclude-
 -a always,exclude -F exe=/usr/sbin/cron
 ```
 
-The `exe` field matches the program that generates the event, so this rule excludes all the events that cron generates, whatever their type. The commands that the jobs run aren't affected: events from them are still recorded.
+The `exe` field matches the program that generates the event, so this rule excludes all the events that are directly emitted by cron, whatever their type. The commands that the jobs run aren't affected: events from them are still recorded.
 
 Load the rules:
 
