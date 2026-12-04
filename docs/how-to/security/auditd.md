@@ -33,7 +33,7 @@ Many of these events are hardwired: they're generated regardless of the audit ru
 
 ## Where audit events are logged
 
-Audit events are generated once audit is enabled in the kernel. Where they end up after that varies. If there is nothing specifically consuming these events, they get sent to the kernel log, and are subject to rate limiting, which means some events can get lost.
+Audit events are generated once auditing is enabled in the kernel. Where they end up after that varies. If there is nothing specifically consuming these events, they get sent to the kernel log where they are subject to rate limiting, which means some events can get lost.
 
 Examples of audit event consumers are `systemd-journald`, via the `systemd-journald-audit.socket` unit, and the `auditd` daemon. If either, or both, are running, they will receive a copy of the audit events and process them.
 
