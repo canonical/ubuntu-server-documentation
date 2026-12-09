@@ -4,6 +4,13 @@ myst:
     description: "How Ubuntu mediates network input, privilege elevation, and system calls at the network, userspace, and kernel boundaries."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (network-userspace-kernel-boundaries)=
 # Network, userspace, and kernel boundaries
 

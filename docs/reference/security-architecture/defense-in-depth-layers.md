@@ -4,6 +4,13 @@ myst:
     description: "The four layers of security mechanisms in Ubuntu, from the network to the hardware, and which of them are enabled by default."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (layered-defense-in-depth-architecture)=
 # Layered defense-in-depth architecture
 
