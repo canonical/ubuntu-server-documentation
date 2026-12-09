@@ -4,6 +4,13 @@ myst:
     description: "Introduction to identity mapping (idmap) backends for mapping Windows SIDs to Unix UIDs and GIDs in Active Directory integration."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (identity-mapping-idmap-backends)=
 # Identity Mapping (idmap) backends
 

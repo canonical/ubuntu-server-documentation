@@ -4,6 +4,13 @@ myst:
     description: Introduction to WireGuard VPN including concepts, architecture, peer-to-site, site-to-site configurations, and security features.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (introduction-to-wireguard-vpn)=
 # Introduction to WireGuard VPN
 

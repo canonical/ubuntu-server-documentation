@@ -4,6 +4,13 @@ myst:
     description: System performance tuning concepts and tools for Ubuntu Server including CPU power management, hardware locality, and workload optimization.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (explanation-system-tuning)=
 # Performance
 

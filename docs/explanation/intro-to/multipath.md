@@ -4,6 +4,13 @@ myst:
     description: Introduction to Device Mapper Multipathing for managing multiple I/O paths between servers and storage arrays on Ubuntu Server.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (introduction-to-multipath)=
 # Introduction to device mapper multipathing ("multipath")
 

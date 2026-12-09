@@ -4,6 +4,13 @@ myst:
     description: "Explore container tools available on Ubuntu Server, including Docker, LXD, and other containerization technologies."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (container-tools-in-the-ubuntu-space)=
 # Container tools in the Ubuntu space
 

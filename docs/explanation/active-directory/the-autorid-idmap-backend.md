@@ -4,6 +4,13 @@ myst:
     description: "Learn about the AutoRID IDMap backend for simplified UID/GID allocation in Active Directory environments, particularly multidomain deployments."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (the-autorid-idmap-backend)=
 # The AutoRID IDMap backend
 
