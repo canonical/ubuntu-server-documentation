@@ -4,6 +4,13 @@ myst:
     description: Introductory tutorial on the Ubuntu terminal. Understand what the terminal is, then use it to navigate the file system, work with files, and manage permissions.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (welcome-to-the-terminal)=
 # Welcome to the terminal
 
