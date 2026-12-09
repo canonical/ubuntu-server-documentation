@@ -4,6 +4,13 @@ myst:
     description: Understanding Active Directory integration with Ubuntu Server including domain joining, authentication methods, and identity mapping.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (explanation-active-directory-integration)=
 # Active Directory integration
 

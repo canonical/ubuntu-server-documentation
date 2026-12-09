@@ -4,6 +4,13 @@ myst:
     description: "Learn about the RID IDMap backend for deterministic UID/GID allocation for Linux systems joined to Active Directory environments."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (the-rid-idmap-backend)=
 # The RID IDMap backend
 

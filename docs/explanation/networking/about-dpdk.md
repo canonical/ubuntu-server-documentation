@@ -4,6 +4,13 @@ myst:
     description: "Understand the Data Plane Development Kit (DPDK), a framework for fast packet processing in user space on Ubuntu Server."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (about-dpdk)=
 # About DPDK
 
@@ -33,7 +40,7 @@ Cards must be unassigned from their kernel driver and instead be assigned to `ui
 The newer VFIO-PCI requires that you activate the following kernel parameters to enable the input-output memory management unit (IOMMU):
 
 ```text
-iommu=pt intel_iommu=on          
+iommu=pt intel_iommu=on
 ```
 
 Alternatively, on {term}`AMD`:
@@ -138,7 +145,7 @@ The following is an example of the file `/etc/dpdk/interfaces` configuring two p
 #
 # <bus> <id>     <driver>
 pci 0000:04:00.0 uio_pci_generic
-pci 0000:04:00.1 vfio-pci     
+pci 0000:04:00.1 vfio-pci
 ```
 
 Cards are identified by their PCI-ID. If you are need to check, you can use the tool `dpdk_nic_bind.py` to show the currently available devices -- and the drivers they are assigned to. For example, running the command `dpdk_nic_bind.py --status` provides the following details:

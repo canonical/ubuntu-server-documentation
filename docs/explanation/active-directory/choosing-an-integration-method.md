@@ -4,6 +4,13 @@ myst:
     description: "Understand different methods for integrating Ubuntu Server with Active Directory, including SSSD, Samba, and Winbind options."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (choosing-an-integration-method)=
 # Choosing an integration method
 
