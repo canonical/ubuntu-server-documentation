@@ -4,12 +4,17 @@ myst:
     description: "Comprehensive glossary of Ubuntu Server terminology, including definitions for common technical terms and concepts."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 9 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (reference-glossary)=
 # Glossary
 
-We are currently compiling and defining terms for this glossary. If you would
-like to help, please visit our {ref}`contributions page <contribute>`
-for details on how to get involved.
+We are currently compiling and defining terms for this glossary.
 
 **Jump to:**
 
