@@ -360,13 +360,22 @@ On a production system this might not be enough, and could cause a critical serv
 - `$nrconf{restart}`: Sets the default restart mode. Set it to `'a'` to restart services automatically, or `'l'` to only list the services that need a restart, leaving the actual restart to you.
 - `$nrconf{override_rc}`: Maps service names to a boolean that decides whether `needrestart` may restart them. Set a critical service to `0` to exclude it from automatic restarts while still allowing the rest of the system to be handled automatically.
 
-For example, to prevent a critical service from being restarted automatically while keeping automatic restarts enabled for everything else:
+For example, to prevent **only one** critical service from being restarted automatically while keeping automatic restarts enabled for **everything else**:
 
 ```perl
 $nrconf{override_rc} = {
     qr(^whatever-critical-service\.service$) => 0,
 };
 ```
+
+To **add** a critical service to the list of predefined services that are never restarted automatically
+
+- either add `qr(^whatever-critical-service\.service$) => 0,` to `$nrconf{override_rc}` in `/etc/needrestart/needrestart.conf`
+- or create a drop-in configuration file like `/etc/needrestart/conf.d/whatever-critical-service.conf` with the following content:
+
+  ```perl
+  $nrconf{override_rc}{qr(^whatever-critical-service\.service$)} = 0;
+  ```
 
 ## When to consider disabling automatic updates
 
