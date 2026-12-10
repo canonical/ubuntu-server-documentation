@@ -4,6 +4,13 @@ myst:
     description: "Learn how to set up your local environment, build the docs, then test and submit contributions to Ubuntu Server documentation."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 10 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (local-development)=
 # Local development
 
