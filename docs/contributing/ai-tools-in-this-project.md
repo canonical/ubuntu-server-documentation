@@ -4,6 +4,13 @@ myst:
     description: "Placeholder: one sentence on the AI tools available in this repo and how contributors and maintainers invoke them (keep under 160 characters)."
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 10 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (ai-tools-in-this-project)=
 # AI tools in this project
 
