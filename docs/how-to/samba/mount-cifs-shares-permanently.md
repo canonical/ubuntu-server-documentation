@@ -4,6 +4,13 @@ myst:
     description: Configure automatic mounting of CIFS shares at boot from Windows or Samba servers for persistent network file access on Ubuntu.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (mount-cifs-shares-permanently)=
 # How to mount CIFS shares permanently
 

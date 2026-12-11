@@ -4,6 +4,13 @@ myst:
     description: Join Samba server to Active Directory domain using realmd to serve files and printers with SMB authentication for AD users.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (member-server-in-an-ad-domain)=
 # Member server in an Active Directory domain
 

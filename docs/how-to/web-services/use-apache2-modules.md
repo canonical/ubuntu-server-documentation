@@ -4,6 +4,13 @@ myst:
     description: Install and manage Apache2 modules to extend web server functionality with dynamic loading, WSGI, and custom features on Ubuntu.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (use-apache2-modules)=
 # How to use Apache2 modules
 

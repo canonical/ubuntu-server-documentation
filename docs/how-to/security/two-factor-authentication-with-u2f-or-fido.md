@@ -4,6 +4,13 @@ myst:
     description: Configure OpenSSH U2F/FIDO hardware authentication devices for enhanced two-factor security using ecdsa-sk or ed25519-sk keys.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (two-factor-authentication-with-u2f-or-fido)=
 # Two factor authentication with U2F/FIDO
 

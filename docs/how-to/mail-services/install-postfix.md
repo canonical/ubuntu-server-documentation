@@ -4,6 +4,13 @@ myst:
     description: Install and configure Postfix mail server on Ubuntu for SMTP email delivery, with dovecot SASL, without Virtual Domains or advanced configurations.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (install-postfix)=
 # Install and configure Postfix
 

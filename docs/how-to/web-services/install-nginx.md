@@ -4,6 +4,13 @@ myst:
     description: Install nginx HTTP server on Ubuntu as a powerful alternative to Apache for high-performance web services and applications.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (install-nginx)=
 # How to install nginx
 

@@ -4,6 +4,13 @@ myst:
     description: Upgrade Ubuntu Server to the next major LTS release with this comprehensive guide covering a pre-upgrade checklist and the do-release-upgrade procedure.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (upgrade-your-release)=
 # How to upgrade your Ubuntu release
 

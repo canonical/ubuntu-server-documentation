@@ -4,6 +4,13 @@ myst:
     description: Set up web servers and proxy servers on Ubuntu Server with guides for Apache2, nginx, and Squid configuration.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (how-to-web-services)=
 # Web services
 

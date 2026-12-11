@@ -4,6 +4,13 @@ myst:
     description: Connect two distinct networks over the internet using site-to-site WireGuard VPN tunnel for secure inter-site communications.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (wireguard-vpn-site-to-site)=
 # WireGuard VPN site-to-site
 

@@ -4,6 +4,13 @@ myst:
     description: Set up SSSD with OpenLDAP for users and groups combined with Kerberos authentication in an Active Directory-like configuration.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (sssd-with-ldap-and-kerberos)=
 # How to set up SSSD with LDAP and Kerberos
 

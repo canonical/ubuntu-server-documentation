@@ -4,6 +4,13 @@ myst:
     description: Join an Active Directory forest with the RID identity mapping backend, managing multiple domains with carefully planned UID/GID ranges.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (join-a-forest-with-the-rid-backend)=
 # Join a forest with the rid backend
 

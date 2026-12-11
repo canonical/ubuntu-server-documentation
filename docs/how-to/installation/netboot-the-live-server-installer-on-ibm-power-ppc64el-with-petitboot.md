@@ -4,6 +4,13 @@ myst:
     description: Network boot Ubuntu Server installer on IBM Power (ppc64el) using Petitboot with ipmitool for remote PXE-style installation.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (netboot-the-live-server-installer-on-ibm-power-ppc64el-with-petitboot)=
 # Netboot the live server installer on IBM Power (ppc64el) with Petitboot
 

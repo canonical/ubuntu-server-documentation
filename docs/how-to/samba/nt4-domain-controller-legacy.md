@@ -4,6 +4,13 @@ myst:
     description: Legacy guide to configure Samba as Windows NT4-style Primary Domain Controller with centralized user and machine credentials.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (nt4-domain-controller-legacy)=
 # NT4 domain controller (legacy)
 

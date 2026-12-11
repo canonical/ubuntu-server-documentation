@@ -4,6 +4,13 @@ myst:
     description: Manage Ubuntu Server users securely using sudo and sudo-rs for privilege escalation without requiring the root account password.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (user-management)=
 # User management
 

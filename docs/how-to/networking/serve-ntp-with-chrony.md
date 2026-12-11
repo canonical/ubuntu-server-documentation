@@ -4,6 +4,13 @@ myst:
     description: Configure chrony as an NTP server on Ubuntu to serve Network Time Protocol information and continuously sync system clock for accuracy.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (serve-ntp-with-chrony)=
 # How to serve the Network Time Protocol with Chrony
 

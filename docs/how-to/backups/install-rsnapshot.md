@@ -4,6 +4,13 @@ myst:
     description: Install and configure rsnapshot for incremental, scheduled backups of local and remote filesystems using rsync with hard links.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (install-rsnapshot)=
 # How to install and configure rsnapshot
 

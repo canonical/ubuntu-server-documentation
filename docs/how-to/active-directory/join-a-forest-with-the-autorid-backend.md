@@ -4,6 +4,13 @@ myst:
     description: Join a complex Active Directory forest using winbind with the autorid backend for automatic UID/GID range allocation across domains.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (join-a-forest-with-the-autorid-backend)=
 # Join a forest with the autorid backend
 

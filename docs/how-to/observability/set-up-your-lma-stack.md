@@ -4,6 +4,13 @@ myst:
     description: Deploy Logging, Monitoring, and Alerting (LMA) stack with Telegraf, Prometheus, Grafana, and Alertmanager for infrastructure observability.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (set-up-your-lma-stack)=
 # Set up your LMA stack
 

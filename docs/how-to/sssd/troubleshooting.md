@@ -4,6 +4,13 @@ myst:
     description: Troubleshoot SSSD issues by adjusting debug levels, checking configuration, and using diagnostic tools like sssctl for problem resolution.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (troubleshooting-sssd)=
 # Troubleshooting SSSD
 

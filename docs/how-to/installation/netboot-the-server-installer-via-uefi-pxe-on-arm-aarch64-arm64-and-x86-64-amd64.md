@@ -4,6 +4,13 @@ myst:
     description: Install Ubuntu Server via UEFI PXE netboot on ARM (aarch64/arm64) and x86_64 (amd64) architectures using the live server installer.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (netboot-the-server-installer-via-uefi-pxe-on-arm-aarch64-arm64-and-x86-64-amd64)=
 # Netboot the server installer via UEFI PXE on ARM (aarch64, arm64) and x86_64 (amd64)
 

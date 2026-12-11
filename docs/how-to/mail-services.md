@@ -4,6 +4,13 @@ myst:
     description: Configure mail services on Ubuntu Server with installation and configuration guides for Postfix, Exim4, and Dovecot.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (how-to-mail-services)=
 # Mail services
 

@@ -4,6 +4,13 @@ myst:
     description: Troubleshoot DNSSEC issues in BIND9 or systemd-resolved with test domains, log analysis, and validation tools to diagnose DNS security extension failures.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (dnssec-troubleshooting)=
 # Basic DNSSEC troubleshooting
 

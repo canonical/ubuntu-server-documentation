@@ -4,6 +4,13 @@ myst:
     description: Manage data and storage on Ubuntu Server with guides for OpenLDAP, databases, logical volumes, and backup solutions.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (how-to-data-and-storage)=
 # Data and storage
 

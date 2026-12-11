@@ -4,6 +4,13 @@ myst:
     description: Install and configure MySQL database server on Ubuntu for mission-critical, multi-threaded SQL database applications and workloads.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (install-mysql)=
 # Install and configure a MySQL server
 

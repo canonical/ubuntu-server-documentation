@@ -4,6 +4,13 @@ myst:
     description: Choose between Ubuntu Server arm64 (4k page size) and arm64+largemem (64k page size) installer options based on your workload requirements.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (choosing-between-the-arm64-and-arm64-largemem-installer-options)=
 # Choose between the arm64 and arm64+largemem installer options
 

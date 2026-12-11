@@ -4,6 +4,13 @@ myst:
     description: Automated Ubuntu Server installation on IBM z/VM (s390x) using autoinstall with DASD storage and non-VLAN network configuration.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (non-interactive-ibm-z-vm-autoinstall-s390x)=
 # Non-interactive IBM z/VM autoinstall (s390x)
 
