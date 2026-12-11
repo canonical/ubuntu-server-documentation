@@ -4,6 +4,13 @@ myst:
     description: Install and configure Open vSwitch with DPDK support on Ubuntu for high-performance networking with libvirt and qemu-kvm integration.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (dpdk-with-open-vswitch)=
 # How to use Open vSwitch with DPDK
 

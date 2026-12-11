@@ -4,6 +4,13 @@ myst:
     description: Combine Nagios 3 availability monitoring with Munin performance monitoring for comprehensive server and service monitoring on Ubuntu.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (use-nagios-with-munin)=
 # How to use Nagios with Munin
 

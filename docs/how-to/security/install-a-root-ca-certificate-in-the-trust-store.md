@@ -4,6 +4,13 @@ myst:
     description: Install enterprise root CA certificates in Ubuntu's trust store to enable secure communication with internal infrastructure.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (install-a-root-ca-certificate-in-the-trust-store)=
 
 # Install a root CA certificate in the trust store

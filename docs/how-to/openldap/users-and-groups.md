@@ -4,6 +4,13 @@ myst:
     description: Manage LDAP users and groups with ldapscripts package and integrate with SSSD for UNIX user information storage in OpenLDAP.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (ldap-users-and-groups)=
 # How to set up LDAP users and groups
 

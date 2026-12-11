@@ -4,6 +4,13 @@ myst:
     description: Configure primary and secondary Kerberos servers using OpenLDAP backend for integrated principal storage and management.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (kerberos-with-openldap-backend)=
 # How to set up Kerberos with OpenLDAP backend
 

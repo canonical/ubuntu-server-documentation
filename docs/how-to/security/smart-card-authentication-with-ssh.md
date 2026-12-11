@@ -4,6 +4,13 @@ myst:
     description: Enable smart card public key authentication with OpenSSH using opensc-pkcs11 drivers on Ubuntu Server 18.04 and later.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (smart-card-authentication-with-ssh)=
 # Smart card authentication with SSH
 

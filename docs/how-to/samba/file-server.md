@@ -4,6 +4,13 @@ myst:
     description: Set up Samba as a file server to share files between Ubuntu and Windows clients with or without authentication requirements.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (samba-file-server)=
 # Set up Samba as a file server
 

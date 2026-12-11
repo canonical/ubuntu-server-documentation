@@ -4,6 +4,13 @@ myst:
     description: Deploy and run Canonical rocks container images using Docker with practical examples for OCI-compliant image deployment workflows.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (run-rocks-on-your-server)=
 # How to run rocks on your server
 

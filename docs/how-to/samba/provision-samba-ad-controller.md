@@ -4,6 +4,13 @@ myst:
     description: Bootstrap and provision a Samba Active Directory Domain Controller for authentication services without file or print sharing.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (provision-samba-ad-controller)=
 # Provisioning a Samba Active Directory Domain Controller
 

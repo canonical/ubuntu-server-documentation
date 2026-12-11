@@ -4,6 +4,13 @@ myst:
     description: Create Ubuntu virtual machines quickly using uvtool to synchronize and deploy cloud images locally with libvirt on Ubuntu 14.04+.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (cloud-image-vms-with-uvtool)=
 # Create cloud image VMs with UVtool
 

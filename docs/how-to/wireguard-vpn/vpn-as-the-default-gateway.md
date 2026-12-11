@@ -4,6 +4,13 @@ myst:
     description: Route all internet traffic through WireGuard VPN for privacy on untrusted networks like airports, coffee shops, and public WiFi.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (using-the-vpn-as-the-default-gateway)=
 # Using the VPN as the default gateway
 

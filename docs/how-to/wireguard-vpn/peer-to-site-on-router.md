@@ -4,6 +4,13 @@ myst:
     description: Configure peer-to-site WireGuard VPN directly on your home router to provide secure remote access to your home network.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (wireguard-vpn-peer-to-site-on-router)=
 # WireGuard VPN peer-to-site (on router)
 

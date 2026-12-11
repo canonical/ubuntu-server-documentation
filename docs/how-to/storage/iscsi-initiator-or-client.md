@@ -4,6 +4,13 @@ myst:
     description: Configure Ubuntu Server as an iSCSI initiator to connect to remote iSCSI targets for block-level network storage access.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (iscsi-initiator-or-client)=
 # iSCSI initiator (or client)
 

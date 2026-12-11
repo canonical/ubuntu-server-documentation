@@ -4,6 +4,13 @@ myst:
     description: Security best practices for WireGuard VPN including bidirectional traffic considerations, firewall rules, and PreSharedKey configuration.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (security-tips-for-wireguard-vpn)=
 # Security tips for WireGuard VPN
 

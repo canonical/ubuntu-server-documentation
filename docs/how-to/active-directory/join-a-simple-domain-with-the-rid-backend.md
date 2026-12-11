@@ -4,6 +4,13 @@ myst:
     description: Complete configuration to join a single Active Directory domain using winbind with RID backend for deterministic UID/GID mapping.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (join-a-simple-domain-with-the-rid-backend)=
 # Join a simple domain with the rid backend
 

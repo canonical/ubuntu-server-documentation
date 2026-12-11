@@ -4,6 +4,13 @@ myst:
     description: Install and configure BIND9 DNS server on Ubuntu to map IP addresses and FQDNs, with tools for testing and troubleshooting DNS issues.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (install-dns)=
 # Domain Name Service (DNS)
 

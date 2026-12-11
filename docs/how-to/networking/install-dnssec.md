@@ -4,6 +4,13 @@ myst:
     description: Enable DNSSEC on your BIND9 DNS server to verify DNS data authenticity and integrity by serving signed zone records like DS and DNSKEY.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (install-dnssec)=
 # Installing DNS Security Extensions (DNSSEC)
 

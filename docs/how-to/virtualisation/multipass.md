@@ -4,6 +4,13 @@ myst:
     description: Install and use Multipass to quickly create Ubuntu VMs with a single command on Linux, Windows, and macOS using snap packages.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 <!-- vale Canonical.004-Canonical-product-names = NO -->
 (create-vms-with-multipass)=
 # How to create a VM with Multipass

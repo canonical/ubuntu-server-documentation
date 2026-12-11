@@ -4,6 +4,13 @@ myst:
     description: Install and configure an MIT Kerberos server on Ubuntu with primary and secondary KDC setup, including DNS and NTP prerequisites.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (install-a-kerberos-server)=
 # How to install a Kerberos server
 

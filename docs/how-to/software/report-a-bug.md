@@ -4,6 +4,13 @@ myst:
     description: Report bugs in Ubuntu Server using apport-cli to file detailed bug reports on Launchpad with system information.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (report-a-bug)=
 # How to report a bug in Ubuntu Server
 

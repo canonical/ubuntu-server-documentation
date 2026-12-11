@@ -4,6 +4,13 @@ myst:
     description: Set up WireGuard VPN on Ubuntu Server for peer-to-site and site-to-site connections with security tips and troubleshooting.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (how-to-wireguard-vpn)=
 # WireGuard VPN
 

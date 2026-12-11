@@ -4,6 +4,13 @@ myst:
     description: Interactive Ubuntu Server installation on IBM z/VM (s390x) using the live server installer with manual configuration steps.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (interactive-live-server-installation-on-ibm-z-vm-s390x)=
 # Interactive live server installation on IBM z/VM (s390x)
 
@@ -20,7 +27,7 @@ Find a place to download the installer image:
 :dir: ~
 wget http://cdimage.ubuntu.com/ubuntu/releases/20.04.5/release/ubuntu-20.04.5-live-server-s390x.iso
 
---2020-08-08 16:01:52--  
+--2020-08-08 16:01:52--
 http://cdimage.ubuntu.com/ubuntu/releases/20.04.5/release/ubuntu-20.04.5-live-server-s390x.iso
 Resolving cdimage.ubuntu.com (cdimage.ubuntu.com)... 2001:67c:1560:8001::1d, 2001:67c:1360:8001::27, 2001:67c:1360:8001::28, ...
 Connecting to cdimage.ubuntu.com 
@@ -30,7 +37,7 @@ Length: 705628160 (673M) [application/x-iso9660-image]
 Saving to: ‘ubuntu-20.04.5-live-server-s390x.iso’
 
 ubuntu-20.04.5-live 100%[===================>] 672.94M  37.1MB/s    in 
-17s     
+17s
 
 2020-08-08 16:02:10 (38.8 MB/s) - ‘ubuntu-20.04.5-live-server-s390x.iso’ saved 
 [705628160/705628160]

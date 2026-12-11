@@ -4,6 +4,13 @@ myst:
     description: Set up Ruby on Rails web framework on Ubuntu with Apache2 and MySQL for database-backed application development.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (install-ruby-on-rails)=
 # How to install and configure Ruby on Rails
 

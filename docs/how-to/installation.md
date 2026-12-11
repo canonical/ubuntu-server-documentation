@@ -4,6 +4,13 @@ myst:
     description: Ubuntu Server installation guides for automatic installs, netboot, and architecture-specific setups including amd64, arm64, ppc64el, and s390x.
 ---
 
+<!--
+This page was synced with its new version in the new OS docs on Dec 11 2026.
+Please do not make any further edits to this page.
+Propose any changes to the contents of this page against the OS docs directly:
+https://ubuntu.com/os/docs/latest/
+-->
+
 (how-to-server-installation)=
 # Server installation
 
