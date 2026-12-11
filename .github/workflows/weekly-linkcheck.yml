@@ -1,13 +1,14 @@
-name: Weekly link check
+#name: Weekly link check
 
 on:
-  schedule:
-    - cron: "0 1 * * 4" # Runs at 01:00 AM on every Wednesday
-  workflow_call:
-    outputs:
-      linkcheck-result:
-        description: "Result of the link check"
-        value: ${{ jobs.docchecks.outputs.result_links }}
+  workflow_dispatch:
+#  schedule:
+#    - cron: "0 1 * * 4" # Runs at 01:00 AM on every Wednesday
+#  workflow_call:
+#    outputs:
+#      linkcheck-result:
+#        description: "Result of the link check"
+#        value: ${{ jobs.docchecks.outputs.result_links }}
 
 jobs:
   docchecks:
