@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (about-squid-proxy-servers)=
 # About Squid proxy servers
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/servers/web-services/about-squid-proxy-servers).
+:::
+
 [Squid](http://www.squid-cache.org/) is a proxy caching server. It provides proxy and cache services for Hyper Text Transport Protocol ({term}`HTTP`), File Transfer Protocol (FTP), and other popular network protocols. It acts as an intermediary between web servers and clients, storing content from the web and then providing a local copy for fast access, which improves network performance. It can also filter web traffic, helping to improve security.
 
 The Squid proxy cache server scales from the branch office to enterprise level networks. It provides extensive, granular access controls, and monitoring of critical parameters via the Simple Network Management Protocol (SNMP).

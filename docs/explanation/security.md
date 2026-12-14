@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (explanation-security)=
 # Security
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/).
+:::
+
 There are many steps you can take to strengthen the security posture of your system. In this section you will find explanations of various concepts related to security.
 
 ## General configuration
