@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-virtualisation)=
 # Virtualisation
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/).
+:::
+
 In this section we show how to install, configure and use various options for creating virtual machines (VMs). For more information about these options, you may want to refer to our {ref}`Introduction to virtualization <introduction-to-virtualization>`
   
 ## Virtual machines

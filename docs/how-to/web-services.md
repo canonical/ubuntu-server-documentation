@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-web-services)=
 # Web services
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/web-services/).
+:::
+
 Web servers are used to serve content over a network (or the Internet). If you want more of an introduction to the different types of web servers available in Ubuntu, check out our {ref}`introduction-to-web-services`.
 
 ## Proxy servers

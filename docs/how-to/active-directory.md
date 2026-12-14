@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-active-directory-integration)=
 # Active Directory integration
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/active-directory/).
+:::
+
 If you have a Microsoft Active Directory domain set up, you can join your Ubuntu Server to it. There are a number of choices you need to make about your setup before you can begin, so you may want to refer to our {ref}`AD integration explanations <explanation-active-directory-integration>` first.
 
 ```{toctree}

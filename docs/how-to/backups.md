@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-backups-and-version-control)=
 # Backups and version control
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/backups/).
+:::
+
 It's important to back up your Ubuntu installation so you can recover quickly if you experience data loss. You can create redundancy by using multiple back-up methods. Redundant data is useful if the primary back-up fails. 
 
 It is important to develop a backup plan that consists of:

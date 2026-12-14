@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-debugging)=
 # Debugging
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/performance/debugging/).
+:::
+
 These pages are for those interested in deeper debugging and analysis on an Ubuntu system.
 
 * {ref}`About debuginfod <about-debuginfod>`
