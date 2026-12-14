@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-crypto-libraries)=
 # Introduction to cryptographic libraries 
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/cryptography/intro-to-crypto-libraries).
+:::
+
 When choosing a crypto library, the following aspects should be considered to maintain security and compliance. Typically, you will want to answer questions such as: How can we ensure legacy crypto systems with known vulnerabilities are not being used? How can we enforce minimum key size requirements? And what criteria should we use to accept X.509 certificates when connecting to remote servers?
 
 <!-- vale Canonical.004-Canonical-product-names = NO -->

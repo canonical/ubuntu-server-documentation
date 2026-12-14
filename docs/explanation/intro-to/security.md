@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-security)=
 # Introduction to security
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/intro-to-security).
+:::
+
 Security should always be considered when you install, deploy, and use an
 Ubuntu system. While a fresh installation of Ubuntu is usually safe for
 immediate use, your system's security posture will be very important depending

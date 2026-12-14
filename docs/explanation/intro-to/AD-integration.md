@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-active-directory-integration)=
 # Introduction to Active Directory integration
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/windows-integration/active-directory/intro-to-ad-integration).
+:::
+
 :::{image} ../../images/ad_integration.png
 :alt: Active Directory integration overview
 :class: only-light
