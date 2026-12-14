@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (choosing-an-integration-method)=
 # Choosing an integration method
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/windows-integration/active-directory/choosing-an-integration-method).
+:::
+
 There are multiple mechanisms to join an Ubuntu system to an Active Directory tree (single domain) or a forest (multiple domains with trust relationships). It's important to understand the features, pros, and cons, of each method, and cross reference those with what is the objective of the integration.
 
 Three main criteria need to be evaluated:

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (dnssec)=
 # DNS Security Extensions (DNSSEC)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/dnssec/about-dnssec).
+:::
+
 DNSSEC is a security extension for the Domain Name System (DNS). DNS is a mapping between names and Internet Protocol (IP) addresses, allowing the use of friendly names instead of sequences of numbers when reaching web sites. Additionally, it stores extra information about a given domain, such as:
 
 * Who the point of contact is

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (security-identifiers-sids)=
 # Security identifiers (SIDs)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/windows-integration/active-directory/security-identifiers-sids).
+:::
+
 One of the more challenging aspects of integrating with Active Directory is called Identity Mapping. Windows entities (users, groups, computers, etc) have identifiers called SID, which stands for *Security IDentifier*. This is not just a number: it has a structure and is composed of several values. Linux users and groups identifiers, on the other hand, are a single number..
 
 :::{note}

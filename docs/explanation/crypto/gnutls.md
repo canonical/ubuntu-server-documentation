@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (gnutls)=
 # GnuTLS
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/cryptography/gnutls).
+:::
+
 When initialized, the {term}`GnuTLS` library tries to read its system-wide configuration file `/etc/gnutls/config`. This file is present in Ubuntu Noble 24.04 LTS and later, but previous releases did not ship it. In that case, if you want to make configuration changes, it has to be created manually.
 
 This config file can be used to disable (or mark as insecure) algorithms and
