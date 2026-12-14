@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (pam-motd)=
 # pam_motd
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/system-utilities/pam-motd).
+:::
+
 When logging into an Ubuntu server you may have noticed the informative Message Of The Day (MOTD).
 
 ## Packages adding to MOTD

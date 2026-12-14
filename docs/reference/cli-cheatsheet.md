@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (command-line-cheat-sheet)=
 # Command-line cheat sheet
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/command-line/cli-cheatsheet).
+:::
+
 This page lists the most common commands in the Ubuntu command line.
 For full details on any command, run `man <command>` in your terminal.
 

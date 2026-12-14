@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (terminal-multiplexers)=
 # Terminal multiplexers
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/command-line/terminal-multiplexers).
+:::
+
 Terminal multiplexers are essential tools for system administrators and power users. They allow you to run multiple terminal sessions within a single window, detach from sessions while keeping processes running, and reattach to those sessions later. This provides protection against network disconnects, enables persistent remote sessions, and allows you to organize your workflow across multiple virtual terminals.
 
 The key benefits of using a terminal multiplexer include:

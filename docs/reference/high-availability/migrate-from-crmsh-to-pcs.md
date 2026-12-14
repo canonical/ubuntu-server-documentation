@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (migrate-from-crmsh-to-pcs)=
 # Migrate from crmsh to pcs
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/high-availability/migration-from-crmsh-to-pcs).
+:::
+
 From Ubuntu 23.04 Lunar Lobster onward, `pcs` is the recommended and supported tool for setting up and managing Corosync/Pacemaker clusters in Ubuntu. This is the final Ubuntu release where `crmsh` will be supported (but not recommended) so users will have time to migrate away from `crmsh`.
 
 The migration from `crmsh` to `pcs` is not very complex since both have a similar command-line interface (CLI). Here is a direct mapping of some useful commands from `crmsh` to `pcs`.

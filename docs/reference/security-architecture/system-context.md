@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (security-system-context)=
 # System context and external trust boundaries
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/security-architecture/system-context).
+:::
+
 An Ubuntu system interacts with two kinds of external entities:
 
 * **Untrusted entities**, such as users, network peers, and attached devices, can send arbitrary input to the system. 
