@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (configure-nginx)=
 # How to configure nginx
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/web-services/configure-nginx).
+:::
+
 Once you have {ref}`installed nginx <install-nginx>`, you can customize it for your use with the configuration options explained in this guide.
 
 ## Server blocks

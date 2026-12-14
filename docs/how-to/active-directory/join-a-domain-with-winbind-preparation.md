@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (join-a-domain-with-winbind-preparation)=
 # Join a domain with winbind: preparation
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/active-directory/join-a-domain-with-winbind-preparation).
+:::
+
 Choosing the identity mapping backend, and planning its ranges, is the first and most important aspect of joining a domain. To actually perform the join, however, a few more configuration steps are necessary. These steps are common to both backend types, the only difference being the actual idmap configuration.
 
 To continue, this is the minimum set of packages that are needed:

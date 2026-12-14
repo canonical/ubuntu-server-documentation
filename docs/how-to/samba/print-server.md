@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (samba-print-server)=
 # Set up Samba as a print server
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/samba/print-server).
+:::
+
 Another common way to network Ubuntu and Windows computers is to configure Samba as a *print server*. This will allow it to share printers installed on an Ubuntu server, whether locally or over the network.
 
 Just as we did in {ref}`using Samba as a file server <samba-file-server>`, this section will configure Samba to allow any client on the local network to use the installed printers without prompting for a username and password.

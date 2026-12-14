@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (explanation-cloud-images)=
 # Clouds
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/clouds/).
+:::
+
 Clouds are networks of remote servers providing services via the internet. They have become a popular way to manage storage, software and processing without the need to host physical servers yourself.
 
 ## Cloud-init

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (changing-package-files)=
 # Changing package files
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/software/configuration-and-sources/changing-package-files).
+:::
+
 Many packages in Ubuntu will create extra files when installed. These files can contain metadata, configurations, rules for operating system interaction, and so on. In many cases, these files will be fully managed by updates to a package, leading to issues when they are modified manually. This page goes over some methods for changing the behavior of a package without causing conflicts in maintained files.
 
 ## Configuration files

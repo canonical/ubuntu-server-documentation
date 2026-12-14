@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (wireguard-vpn-site-to-site)=
 # WireGuard VPN site-to-site
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/vpns/wireguard-vpn/site-to-site).
+:::
+
 Another usual VPN configuration where one could deploy WireGuard is to connect two distinct networks over the internet. Here is a simplified diagram:
 
 ```{mermaid}

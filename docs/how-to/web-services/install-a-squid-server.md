@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-a-squid-server)=
 # How to install a Squid server
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/web-services/install-a-squid-server).
+:::
+
 Squid is a filtering and caching mechanism for web servers that can optimise bandwidth and performance. For more information about Squid proxy servers, {ref}`refer to this guide <about-squid-proxy-servers>`.
 
 ## Install Squid

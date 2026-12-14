@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (use-nginx-modules)=
 # How to use nginx modules
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/web-services/use-nginx-modules).
+:::
+
 Like other web servers, nginx supports dynamically loaded modules to provide in-server support for programming languages, security mechanisms, and so on. Ubuntu provides a number of these modules as separate packages that are either installed simultaneously with nginx, or can be installed separately. 
 
 ## Available modules

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (auditd)=
 # Audit system events with auditd
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/system-management/system-services/auditd).
+:::
+
 The Linux kernel includes an audit subsystem that records security-relevant events, such as {term}`AppArmor` denials, logins, and changes to user accounts. The {manpage}`auditd(8)` daemon collects these events and processes them, and the `auditd` package provides tools to define what is recorded and to search the results.
 
 This guide shows how to install `auditd`, where audit events are logged, and how to monitor some common account and security events.

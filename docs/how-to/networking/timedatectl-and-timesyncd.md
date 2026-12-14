@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (timedatectl-and-timesyncd)=
 # Synchronize time using timedatectl and timesyncd
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/networking/time/timedatectl-and-timesyncd).
+:::
+
 Ubuntu can use `timedatectl` and `timesyncd` for synchronizing time, which can be installed as follows. `systemd-timesyncd` used to be part of the default installation, but was replaced by `chrony` since Ubuntu 25.10. You can optionally use `chrony` as a {ref}`Network Time Security (NTS) client <chrony-client>` or to {ref}`serve the Network Time Protocol <serve-ntp-with-chrony>`.
 
 ```{terminal}

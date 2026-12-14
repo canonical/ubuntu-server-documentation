@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (security-tips-for-wireguard-vpn)=
 # Security tips for WireGuard VPN
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/vpns/wireguard-vpn/security-tips).
+:::
+
 
 Here are some security tips for your WireGuard deployment.
 

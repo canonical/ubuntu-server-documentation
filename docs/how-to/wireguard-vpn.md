@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-wireguard-vpn)=
 # WireGuard VPN
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/vpns/wireguard-vpn/).
+:::
+
 WireGuard is a straightforward, modern, cross-platform VPN implementation. It is usually used to either connect a single system to a remote site ("peer-to-site") or to connect two distinct networks over the internet ("site-to-site").
 
 ```{toctree}

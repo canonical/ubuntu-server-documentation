@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (join-a-forest-with-the-rid-backend)=
 # Join a forest with the rid backend
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/active-directory/join-a-forest-with-the-rid-backend).
+:::
+
 It's also possible to join an Active Directory forest using the *rid* identity mapping backend. To better understand what is involved, and why it is tricky, let's reuse the example where we joined a single domain with this backend:
 
 ```ini

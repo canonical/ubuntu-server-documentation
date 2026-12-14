@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (troubleshooting-tls-ssl)=
 # Troubleshooting TLS/SSL
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/cryptography/troubleshooting-tls-ssl).
+:::
+
 Debugging TLS/SSL connections and protocols can be daunting due to their complexity. Here are some troubleshooting tips.
 
 ## Separate the client and server

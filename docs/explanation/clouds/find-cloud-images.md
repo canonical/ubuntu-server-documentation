@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (cloud-images)=
 # Cloud images
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/clouds/find-cloud-images).
+:::
+
 
 Canonical produces a variety of cloud-specific images, which are available directly via the clouds themselves, as well as on [https://cloud-images.ubuntu.com](https://cloud-images.ubuntu.com).
 

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (share-access-controls)=
 # Share access controls
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/samba/share-access-controls).
+:::
+
 There are several options available to control access for each individual shared directory. Using the *`[share]`* example, this section will cover some common options.
 
 Since most of these options will deal with user authentication, we first need to briefly address how that is done in Samba.

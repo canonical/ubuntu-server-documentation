@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-kerberos)=
 # Kerberos
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/kerberos/).
+:::
+
 This section assumes you have some familiarity with the terms and concepts used in Kerberos.
 
 You will need a properly configured DNS server set up before you begin. See the {ref}`install-dns` page for instructions on how to set this up.

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (identity-mapping-idmap-backends)=
 # Identity Mapping (idmap) backends
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/windows-integration/active-directory/identity-mapping-idmap-backends).
+:::
+
 In order to have Domain users and groups from an Active Directory system appear in an Ubuntu system as valid, they need to have Linux specific attributes. Some of these attributes map directly to equivalent ones in Active Directory, some need to be translated to something else, and others do not exist at all. This is the problem that the Identity Mapping Backends (`idmap`) try to solve.
 
 There are many different identity mapping backends to choose from, but these tend to be the most commonly used ones:

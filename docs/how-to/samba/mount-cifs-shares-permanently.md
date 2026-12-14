@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (mount-cifs-shares-permanently)=
 # How to mount CIFS shares permanently
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/samba/mount-cifs-shares-permanently).
+:::
+
 Common Internet File System (CIFS) shares are a file-sharing protocol used (mainly) in Windows for accessing files and resources (such as printers) over a network.
 
 Permanently mounting CIFS shares involves configuring your system to automatically connect to these shared resources when the system boots, which is useful when network users need consistent and regular access to them.

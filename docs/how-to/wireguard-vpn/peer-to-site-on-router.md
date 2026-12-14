@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (wireguard-vpn-peer-to-site-on-router)=
 # WireGuard VPN peer-to-site (on router)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/vpns/wireguard-vpn/peer-to-site-on-router).
+:::
+
 
 In this diagram, we are depicting a home network with some devices and a router where we can install WireGuard.
 

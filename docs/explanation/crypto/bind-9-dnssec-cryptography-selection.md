@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (bind-9-dnssec-cryptography-selection)=
 # BIND 9 DNSSEC cryptography selection
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/dnssec/bind-9-dnssec-cryptography-selection).
+:::
+
 Domain Name System Security Extensions (DNSSEC), which provides a set of security features to {term}`DNS`, is a broad topic. In this article, we will briefly show DNSSEC validation happening on a `bind9` DNS server, and then introduce the topic of how we can disable certain cryptographic algorithms from being used in this validation.
 
 ## DNSSEC validation

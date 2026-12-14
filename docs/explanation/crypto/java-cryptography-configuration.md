@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (java-cryptography-configuration)=
 # Java cryptography configuration
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/cryptography/java-cryptography-configuration).
+:::
+
 The Java cryptographic settings are large and complex, with many layers and policies. Here we will focus on one aspect of it, which is how to apply some basic filters to the set of cryptographic algorithms available to applications. The references section at the end contains links to more information.
 
 There are many versions of Java available in Ubuntu. It's best to install the "default" one, which is represented by the `default-jre` (for the Runtime Environment) or `default-jdk` (for the Development Kit). And their non-{term}`GUI` counterparts `default-jre-headless` and `default-jdk-headless`, respectively.

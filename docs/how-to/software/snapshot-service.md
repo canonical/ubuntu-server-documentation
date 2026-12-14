@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (snapshot-service)=
 # How to use the Ubuntu snapshot service
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/software/updates/snapshot-service).
+:::
+
 The Ubuntu snapshot service allows you to access old packages in the Ubuntu
 archive based on past dates. Some of the use cases for this service include:
 

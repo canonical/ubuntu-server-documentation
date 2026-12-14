@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-isc-kea)=
 # How to install and configure isc-kea
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/networking/dhcp/install-isc-kea).
+:::
+
 In this guide we show how to install and configure `isc-kea` in Ubuntu 23.04
 or greater. [Kea](https://www.isc.org/kea/) is the {term}`DHCP` server developed by ISC to replace `isc-dhcp`. It is newer and designed for more modern network environments.
 

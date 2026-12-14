@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (two-factor-authentication-with-totp-or-hotp)=
 # Two factor authentication with TOTP/HOTP
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/ssh/two-factor-authentication-with-totp-or-hotp).
+:::
+
 For the best two factor authentication (2FA) security, we recommend using hardware authentication devices that support U2F/FIDO. See the guide on {ref}`two factor authentication with U2F/FIDO <two-factor-authentication-with-u2f-or-fido>` for details. However, if this is not possible or is impractical to implement in your case, TOTP/{term}`HOTP` based 2FA is an improvement over no two factor at all. Smartphone apps to support this type of 2FA are common, such as Google Authenticator.
 
 ## Background

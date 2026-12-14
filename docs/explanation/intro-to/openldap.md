@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-openldap)=
 # Introduction to OpenLDAP
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/identity-management/intro-to-openldap).
+:::
+
 [Lightweight Directory Access Protocol](https://ldap.com/) (LDAP) is a protocol used for managing hierarchical data.
 OpenLDAP is the open-source implementation of LDAP used in Ubuntu.
 

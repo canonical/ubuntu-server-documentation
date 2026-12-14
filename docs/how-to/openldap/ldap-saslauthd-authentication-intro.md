@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (ldap-saslauthd-authentication-intro)=
 # How to configure OpenLDAP with passthrough authentication
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/openldap/ldap-saslauthd-authentication-intro).
+:::
+
 ## Background
 
 Managing large groups of users is great use case for OpenLDAP, and then allowing external applications to authenticate its users against this database

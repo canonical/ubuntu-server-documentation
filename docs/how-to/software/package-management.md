@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (package-management)=
 # Install and manage packages
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/software/packages/package-management).
+:::
+
 The recommended way to install Debian packages ("deb" files) is using the
 Advanced Packaging Tool (APT), which can be used on the command line using the
 `apt` utility.

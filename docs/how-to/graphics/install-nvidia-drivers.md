@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (nvidia-drivers-installation)=
 # NVIDIA drivers installation
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/graphical-interface/gpu-drivers/install-nvidia-drivers).
+:::
+
 This page shows how to install the NVIDIA drivers from the command line, using either the `ubuntu-drivers` tool (recommended), or APT.
 
 :::{warning}

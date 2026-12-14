@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (serve-ntp-with-chrony)=
 # How to serve the Network Time Protocol with Chrony
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/networking/time/serve-ntp-with-chrony).
+:::
+
 As of Ubuntu 25.10 `chrony` is installed by default, {ref}`functioning as a client <chrony-client>` and keeping your time in sync. However, if you also want to serve NTP information then you need an NTP server.
 
 Between `chrony`, the now-deprecated `ntpd`, and `open-ntp`, there are plenty of options. The solution we recommend is `chrony`.

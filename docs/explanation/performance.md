@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (explanation-system-tuning)=
 # Performance
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/performance/optimization/).
+:::
+
 This area of the documentation is about system tuning and will list various tools that can either help to determine the state of the system or to tune it for a given workload.
 
 (explanation-system-tuning-disclaimer)=

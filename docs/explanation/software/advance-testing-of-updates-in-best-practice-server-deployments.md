@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (advance-testing-of-updates-in-best-practice-server-deployments)=
 # Advance testing of updates in best-practice server deployments
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/software/updates/advance-testing-of-updates-in-best-practice-server-deployments).
+:::
+
 If you manage production server deployments with demanding reliability needs, you probably follow best practices with automated testing of Ubuntu updates in your environment before you deploy them. If an update causes a problem for you, you can hold it back from your production deployments while the problem is resolved.
 
 However, if a problem is identified with a package update *after* release, holding it back in a deployment also holds back security updates for that package. Fixing the issue can also take longer because we also have to consider users who *have* upgraded. Ideally, we would like to identify problems with an update before release, which would allow us to fix it more rapidly, keeping deployments more reliable and secure.

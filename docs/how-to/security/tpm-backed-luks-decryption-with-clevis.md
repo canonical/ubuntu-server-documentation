@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (tpm-backed-luks-decryption-with-clevis)=
 # TPM-based LUKS decryption with Clevis
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/disk-encryption/tpm-backed-luks-decryption-with-clevis).
+:::
+
 [Clevis](https://github.com/latchset/clevis) is a pluggable framework for
 automated decryption. When combined with Trusted Platform Module ({term}`TPM`)
 and Full Disk Encryption ({term}`FDE`) via Linux Unified Key Setup

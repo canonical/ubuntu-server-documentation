@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (kernel-hardware-boundary)=
 # Kernel, hardware, boot, and storage boundary
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/security-architecture/kernel-hardware-boundary).
+:::
+
 This page looks at the lower (see {ref}`layered-defense-in-depth-architecture`) boundary: how Ubuntu establishes trust in the
 code that runs at boot, how it protects data at rest, and how the running
 kernel deals with hardware and firmware.

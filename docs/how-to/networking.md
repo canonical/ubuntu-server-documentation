@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-networking)=
 # Networking
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/networking/).
+:::
+
 This section contains how-to guides on most aspects of networking in Ubuntu. If you would like a broader overview of these topics before getting started, refer to our {ref}`introduction to networking <introduction-to-networking>`.
 
 ## Configuration

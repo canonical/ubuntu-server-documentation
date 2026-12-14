@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (traffic-shaping-tc-cake)=
 # Traffic shaping with tc and CAKE
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/networking/network-tools/traffic-shaping-tc-cake).
+:::
+
 When using an Ubuntu machine as a router, traffic shaping helps prioritize low-latency traffic (such as Voice over IP (VoIP), video calls, and gaming) over bulk transfers. This guide explains how to set up traffic shaping using `tc` (traffic control) with the Common Applications Kept Enhanced (CAKE) queuing discipline.
 
 ## What is bufferbloat?

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-storage)=
 # Storage
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/).
+:::
+
 * The Ubuntu Server installer can set up and install to {ref}`Logical Volume Management (LVM) <manage-logical-volumes>` partitions.
 * Ubuntu Server can be configured as both an {ref}`iSCSI initiator and an iSCSI target. <iscsi-initiator-or-client>`
 

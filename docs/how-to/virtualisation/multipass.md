@@ -16,6 +16,10 @@ https://ubuntu.com/os/docs/latest/
 # How to create a VM with Multipass
 <!-- vale Canonical.004-Canonical-product-names = YES -->
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/virtual-machines/multipass).
+:::
+
 [Multipass](https://canonical.com/multipass) is the recommended method for creating Ubuntu VMs on Ubuntu. It's designed for developers who want a fresh Ubuntu environment with a single command, and it works on Linux, Windows and macOS.
 
 On Linux it's available as a snap:

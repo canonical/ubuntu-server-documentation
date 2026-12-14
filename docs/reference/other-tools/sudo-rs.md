@@ -13,6 +13,10 @@ https://ubuntu.com/os/docs/latest/
 
 # System utility replacements
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/system-utilities/sudo-rs).
+:::
+
 Starting with Ubuntu 25.10, the "oxidization" of Ubuntu (see [Ubuntu
 Discourse](https://discourse.ubuntu.com/t/carefully-but-purposefully-oxidising-ubuntu/56995))
 changed the providers of the system utilities `coreutils` and `sudo` to new

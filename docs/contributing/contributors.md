@@ -15,6 +15,10 @@ https://ubuntu.com/os/docs/latest/
 
 # Our contributors
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/contributing/contributors).
+:::
+
 Curious about what our contributors have been doing? As you can see from the
 sections below (organized alphabetically), there is a huge variety of fixes,
 content updates and improvements being made across the Ubuntu Server

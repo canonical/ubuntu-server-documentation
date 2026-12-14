@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-kerberos)=
 # Introduction to Kerberos
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/identity-management/intro-to-kerberos).
+:::
+
 
 Kerberos is a network authentication system based on the principal of a trusted third party. The other two parties being the user and the service the user wishes to authenticate to. Not all services and applications can use Kerberos, but for those that can, it brings the network environment one step closer to being Single Sign On (SSO).
 

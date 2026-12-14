@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (sssd-with-ldap)=
 # How to set up SSSD with LDAP
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/sssd/with-ldap).
+:::
+
 SSSD can also use LDAP for authentication, authorisation, and user/group information. In this section we will configure a host to authenticate users from an OpenLDAP directory.
 
 ## Prerequisites and assumptions

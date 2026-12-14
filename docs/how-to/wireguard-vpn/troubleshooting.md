@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (troubleshooting-wireguard-vpn)=
 # Troubleshooting WireGuard VPN
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/vpns/wireguard-vpn/troubleshooting).
+:::
+
 The following general checklist should help as a first set of steps to try when you run into problems with WireGuard.
 
 - **Verify public and private keys**: When dealing with multiple peers, it's easy to mix these up, especially because the contents of these keys are just random data. There is nothing identifying them, and public and private keys are basically the same (format-wise).

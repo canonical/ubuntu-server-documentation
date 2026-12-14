@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (ai-tools-in-this-project)=
 # AI tools in this project
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/contributing/ai-tools-in-this-project).
+:::
+
 We provide some AI tooling and scaffolds to help contributors to use AI in this project in line with our {ref}`AI policy <acceptable-use-of-ai>`.
 This page outlines what's available and how to use it.
 

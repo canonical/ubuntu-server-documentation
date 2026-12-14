@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (netboot-the-server-installer-via-uefi-pxe-on-arm-aarch64-arm64-and-x86-64-amd64)=
 # Netboot the server installer via UEFI PXE on ARM (aarch64, arm64) and x86_64 (amd64)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/advanced-installation/netboot-the-server-installer-via-uefi-pxe-on-arm-aarch64-arm64-and-x86-64-amd64).
+:::
+
 
 This document describes the steps to install a system via netbooting and the live server installer (Subiquity) in UEFI mode with Ubuntu 20.04 LTS or later.
 

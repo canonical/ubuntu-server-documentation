@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (the-autorid-idmap-backend)=
 # The AutoRID IDMap backend
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/windows-integration/active-directory/the-autorid-idmap-backend).
+:::
+
 The {manpage}`idmap_autorid(8)` identity mapping backend, like the `rid` one, also provides an algorithmic mapping between SIDs and Linux IDs, with the advantage that it can also automatically cope with Active Directory deployed across multiple domains. There is no need to pre-allocate ranges for each specific existing or future domain. Some planning is required, though:
 
 - Range: the first and last ID that will be allocated on the Linux side by this backend. This includes all possible domains.

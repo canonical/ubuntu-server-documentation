@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (security-suggestions)=
 # Security suggestions
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/security-suggestions).
+:::
+
 Although a fresh install of Ubuntu is relatively safe for immediate use on the
 Internet, in this guide we’ll take a look at some steps you can take to help
 keep your Ubuntu system safe and secure.

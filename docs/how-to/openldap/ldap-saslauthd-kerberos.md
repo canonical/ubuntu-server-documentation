@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (ldap-saslauthd-kerberos)=
 # How to configure OpenLDAP with passthrough SASL authentication using Kerberos
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/openldap/ldap-saslauthd-kerberos).
+:::
+
 ## Before you begin
 
 This guide makes several assumptions about the OpenLDAP setup:

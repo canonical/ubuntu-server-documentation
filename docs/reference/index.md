@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (reference)=
 # Ubuntu Server reference
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/).
+:::
+
 Our reference section is used for quickly checking what software and commands
 are available, and how to interact with various tools.
 

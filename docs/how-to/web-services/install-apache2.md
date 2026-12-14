@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-apache2)=
 # How to install Apache2
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/web-services/install-apache2).
+:::
+
 [The Apache HTTP Server](https://httpd.apache.org/) ("httpd") is a widely used web server on Linux systems, and is often used as part of the LAMP configuration (Linux + Apache + MySQL + PHP/Perl/Python). In this guide, we will show you how to install and configure Apache2, which is the current release of "httpd".
 
 ## Install `apache2`

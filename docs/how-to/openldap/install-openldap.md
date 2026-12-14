@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-openldap)=
 # Install and configure LDAP
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/openldap/install-openldap).
+:::
+
 [Lightweight Directory Access Protocol](https://ldap.com/) (LDAP) is a protocol for managing hierarchical data. OpenLDAP is the open-source implementation of LDAP used in Ubuntu. For information about OpenLDAP and explanations of the key terminology, see {ref}`introduction-to-openldap`.
 
 Installing [slapd (the Stand-alone LDAP Daemon)](https://www.openldap.org/software/man.cgi?query=slapd) creates a minimal working configuration with a top level entry, and an administrator's Distinguished Name (DN).

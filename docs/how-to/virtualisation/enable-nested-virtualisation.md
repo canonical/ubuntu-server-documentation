@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (enable-nested-virtualisation)=
 # How to enable nested virtualization
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/virtual-machines/enable-nested-virtualization).
+:::
+
 The nested virtualization capability allows a guest virtual machine (also referred to as `level 1` or `L1`) that runs on a physical host (`level 0` or `L0`) acting as a hypervisor to create its own guest virtual machines (`L2`).
 
 

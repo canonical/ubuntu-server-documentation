@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-samba)=
 # Samba
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/samba/).
+:::
+
 A Samba server can be deployed as a full Active Directory Domain Controller (Samba AD/DC), providing authentication to domain users -- whether Linux or Windows. 
 
 ```{toctree}

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-web-services)=
 # Introduction to web services
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/servers/web-services/intro-to-web-services).
+:::
+
 Web servers are used to serve web pages requested by client computers. Clients typically request and view web pages using web browser applications such as Firefox, Opera, Chromium, or Internet Explorer.
 
 If you're new to web servers, see this page for more information {ref}`on the key concepts <about-web-servers>`.

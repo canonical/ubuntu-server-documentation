@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (openssh-gssapi)=
 # OpenSSH with GSSAPI/Kerberos authentication
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/ssh/openssh-gssapi).
+:::
+
 OpenSSH can be configured to use {term}`GSSAPI`/{term}`Kerberos` authentication, which allows users to authenticate using their Kerberos tickets. This is particularly useful in environments where Kerberos is already in use, such as in many enterprise networks.
 
 This guide assumes you have a working Kerberos realm, and does not cover setting one up. For background on Kerberos concepts, see {ref}`Introduction to Kerberos <introduction-to-kerberos>`; to deploy a realm on Ubuntu, see {ref}`the Kerberos how-to guides <how-to-kerberos>`.

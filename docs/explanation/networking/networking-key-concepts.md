@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (networking-key-concepts)=
 # Networking key concepts
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/networking/networking-key-concepts).
+:::
+
 This section provides high-level information pertaining to networking, including an overview of network concepts and detailed discussion of popular network protocols.
 
 ## The Transmission Control Protocol and Internet Protocol (TCP/IP)

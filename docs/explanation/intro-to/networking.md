@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-networking)=
 # Introduction to networking
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/networking/intro-to-networking).
+:::
+
 Networks consist of two or more devices which are connected by either physical cabling or wireless links for the purpose of sharing information. Devices can be computer systems, printers, and related equipment.
 
 In this overview, we'll take a look at some of the key principles involved in networks, and some of the most popular tools available to help you manage your networks.

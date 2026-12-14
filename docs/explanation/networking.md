@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (explanation-networking)=
 # Networking
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/networking/).
+:::
+
 This section contains introductions to (and more details about) various aspects of networking in Ubuntu. 
 
 ## Introduction

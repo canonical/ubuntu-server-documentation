@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (network-userspace-kernel-boundaries)=
 # Network, userspace, and kernel boundaries
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/security-architecture/network-userspace-kernel-boundaries).
+:::
+
 This page looks at the two upper (see {ref}`layered-defense-in-depth-architecture`) boundaries in more detail: where network
 input enters userspace, and where userspace processes request services from
 the kernel. It shows how Ubuntu validates untrusted input and mediates

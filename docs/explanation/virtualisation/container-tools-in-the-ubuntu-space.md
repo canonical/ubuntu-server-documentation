@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (container-tools-in-the-ubuntu-space)=
 # Container tools in the Ubuntu space
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/virtualization/containers/container-tools-in-the-ubuntu-space).
+:::
+
 Let's take a look at some of the most commonly used tools and technologies available in the Ubuntu container space.
 
 ## LXC

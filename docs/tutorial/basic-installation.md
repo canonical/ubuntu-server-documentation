@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (basic-installation)=
 # Basic installation
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/tutorial/install-ubuntu/install-ubuntu-server).
+:::
+
 This chapter provides an overview of how to install Ubuntu Server Edition. You can also refer to this guide on [how to operate the installer](https://canonical-subiquity.readthedocs-hosted.com/en/latest/tutorial/operate-server-installer.html) for more information on using the installer, and to this [screen-by-screen reference guide](https://canonical-subiquity.readthedocs-hosted.com/en/latest/tutorial/screen-by-screen.html) for more information about each of the installer screens.
 
 ## Preparing to install

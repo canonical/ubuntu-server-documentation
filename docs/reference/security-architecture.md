@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (security-architecture)=
 # System architecture from a security perspective
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/security-architecture/).
+:::
+
 This page describes the security architecture of Ubuntu as a general-purpose
 operating system: the platform that Ubuntu Server and Ubuntu Desktop share,
 with software delivered as `deb` packages and snaps. It identifies: the trust

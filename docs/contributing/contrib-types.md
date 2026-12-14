@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (contrib-types)=
 # Types of contributions
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/contributing/contrib-types).
+:::
+
 There are many different ways to contribute, no matter your level of prior
 knowledge. Our issue labels include the following options that you can use to
 filter the [issues list](https://github.com/canonical/ubuntu-server-documentation/issues) according to the type of contribution you want to

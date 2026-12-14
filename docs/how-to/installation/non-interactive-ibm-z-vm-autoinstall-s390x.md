@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (non-interactive-ibm-z-vm-autoinstall-s390x)=
 # Non-interactive IBM z/VM autoinstall (s390x)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/advanced-installation/non-interactive-ibm-z-vm-autoinstall-s390x).
+:::
+
 
 This non-interactive installation uses 'autoinstall', which can be considered the successor to the Debian installer (d-i) and preseed on Ubuntu. This is a detailed step-by-step guide, including output and logs (which are partially a bit shortened, as indicated by '...', to limit the size of this document).
 

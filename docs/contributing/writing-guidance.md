@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (writing-guidance)=
 # Guidance for writing
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/contributing/writing-guidance).
+:::
+
 If you get stuck at all -- please don't hesitate to reach out for help!
 
 ## Files and structure

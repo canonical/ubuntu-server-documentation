@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (reference-other-tools)=
 # Other tools
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/system-utilities/).
+:::
+
 Terminal Multiplexers can be a useful tool for system administrators who need to execute multiple sessions in one terminal or SSH connection.
 They also tolerate detaching or disconnection from remote sessions.
 

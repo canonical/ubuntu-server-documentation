@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (layered-defense-in-depth-architecture)=
 # Layered defense-in-depth architecture
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/security-architecture/defense-in-depth-layers).
+:::
+
 Ubuntu protects the system with four layers of security mechanisms. Each layer
 assumes that the layer above it can fail or be compromised, so an attacker
 needs to defeat several independent mechanisms to compromise the system.

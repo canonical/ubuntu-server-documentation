@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (welcome-to-the-terminal)=
 # Welcome to the terminal
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/tutorial/learn-the-command-line/welcome-to-the-terminal).
+:::
+
 On Ubuntu Server, the terminal is the primary way of interacting with your system.
 It's easier to use than you might think, and learning it gives you much more control over your system (including on your Ubuntu Desktop). In this tutorial, you will learn how to use the terminal to navigate your Ubuntu system, find and work with files, and where to find help if you get stuck.
 

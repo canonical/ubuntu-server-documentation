@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (virt-hwe)=
 # Virtualization Hardware Enablement Stack
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/vm-tooling/virt-hwe).
+:::
+
 Starting from [Ubuntu Resolute 26.04](https://releases.ubuntu.com/resolute/), we introduce the hardware enablement (HWE) stack for virtualization components:
 
 - [**qemu-hwe**](https://launchpad.net/ubuntu/+source/qemu-hwe): Hypervisor and system emulation

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-exim4)=
 # Install and configure Exim4
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/mail-services/install-exim4).
+:::
+
 ## Install Exim4
 
 To install [Exim4](https://www.exim.org/), run the following command:

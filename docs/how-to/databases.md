@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-databases)=
 # Databases
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/databases/).
+:::
+
 Ubuntu provides two popular database servers: MySQL and PostgreSQL. Both are popular choices with similar feature sets, and both are equally supported in Ubuntu.
 
 These guides show you how to install and configure them.

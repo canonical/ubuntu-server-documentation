@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-wireguard-vpn)=
 # Introduction to WireGuard VPN
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/vpns/wireguard-vpn/intro-to-wireguard-vpn).
+:::
+
 WireGuard is a simple, fast and modern VPN implementation. It is widely deployed and can be used cross-platform.
 
 VPNs have traditionally been hard to understand, configure and deploy. WireGuard removed most of that complexity by focusing on its single task, and leaving out things like key distribution and pushed configurations. You get a network interface which encrypts and verifies the traffic, and the remaining tasks like setting up addresses, routing, etc, are left to the usual system tools like {manpage}`ip-route(8)` and {manpage}`ip-address(8)`.

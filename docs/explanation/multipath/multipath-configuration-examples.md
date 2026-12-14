@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (multipath-configuration-examples)=
 # Multipath configuration examples
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/storage/multipath/multipath-configuration-examples).
+:::
+
 Before moving on with this section we suggesting reading or being familiar with the topics covered in:
 
 1. {ref}`Introduction to device mapper multipathing <introduction-to-multipath>`

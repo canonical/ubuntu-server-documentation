@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (join-a-simple-domain-with-the-rid-backend)=
 # Join a simple domain with the rid backend
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/active-directory/join-a-simple-domain-with-the-rid-backend).
+:::
+
 Let's expand on the configuration we had for the *rid* backend and complete the `/etc/samba/smb.conf` configuration file with the remaining details. We are joining a single domain called `EXAMPLE.INTERNAL`. The new configuration options were added at the end of the `[global]` section:
 
 ```ini

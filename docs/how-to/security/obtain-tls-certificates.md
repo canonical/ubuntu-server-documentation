@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (obtain-tls-certificates)=
 # Obtain TLS certificates
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/certificates/obtain-tls-certificates).
+:::
+
 Transport Layer Security (TLS) certificates authenticate your server's identity and enable encrypted connections. There are two main approaches:
 
 - **Let's Encrypt** (recommended for internet-facing servers): a free, automated Certificate Authority (CA) whose certificates are trusted by all major browsers and clients.

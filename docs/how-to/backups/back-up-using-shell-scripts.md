@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (back-up-using-shell-scripts)=
 # How to back up using shell scripts
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/backups/back-up-using-shell-scripts).
+:::
+
 In general, a shell script configures which directories to backup, and passes those directories as arguments to the `tar` utility, which creates an archive file. The archive file can then be moved or copied to another location. The archive can also be created on a remote file system such as a {ref}`Network File System (NFS) <install-nfs>` mount.
 
 The `tar` utility creates one archive file out of many files or directories. `tar` can also filter the files through compression utilities, thus reducing the size of the archive file.

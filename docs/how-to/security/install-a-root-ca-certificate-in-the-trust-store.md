@@ -15,6 +15,10 @@ https://ubuntu.com/os/docs/latest/
 
 # Install a root CA certificate in the trust store
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/certificates/install-a-root-ca-certificate-in-the-trust-store).
+:::
+
 Enterprise environments sometimes have a local Certificate Authority (CA) that issues certificates for use within the organization. For an Ubuntu server to be functional, and to trust the hosts in this environment, this CA must be installed in Ubuntu's trust store.
 
 ## Certificate formats

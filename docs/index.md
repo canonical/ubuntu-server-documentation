@@ -12,6 +12,10 @@ Ubuntu Server brings economic and technical scalability to your data center, pub
 
 This documentation always targets the latest LTS version of Ubuntu. When there are differences towards older LTS releases, they are noted in the guide.
 
+:::{important}
+This documentation will move to its new home, [the Ubuntu OS documentation](https://ubuntu.com/os/docs/latest/), in early 2027. Please update your bookmarks and links. After December 12th, all updates to the Server content will be made in the OS documentation. See our [announcement on Discourse](https://discourse.ubuntu.com/t/announcement-the-ubuntu-os-documentation/92776) for more details.
+:::
+
 ## In this documentation
 
 ### Getting started

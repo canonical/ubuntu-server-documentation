@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-mysql)=
 # Install and configure a MySQL server
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/databases/install-mysql).
+:::
+
 [MySQL](https://www.mysql.com/) is a fast, multi-threaded, multi-user, and robust SQL database server. It is intended for mission-critical, heavy-load production systems and mass-deployed software.
 
 ## Install MySQL

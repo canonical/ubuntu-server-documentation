@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-high-availability)=
 # Introduction to High Availability
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/high-availability/intro-to-high-availability).
+:::
+
 
 A definition of high availability clusters [from Wikipedia:](https://en.wikipedia.org/wiki/High-availability_cluster)
 

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (member-server-in-an-ad-domain)=
 # Member server in an Active Directory domain
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/samba/member-server-in-an-ad-domain).
+:::
+
 A Samba server needs to join the Active Directory (AD) domain before it can serve files and printers to Active Directory users. This is different from {ref}`Network User Authentication with SSSD <introduction-to-network-user-authentication-with-sssd>`, where we integrate the AD users and groups into the local Ubuntu system as if they were local. 
 
 For Samba to authenticate these users via Server Message Block (SMB) authentication protocols, we need both for the remote users to be "seen", and for Samba itself to be aware of the domain. In this scenario, Samba is called a Member Server or Domain Member.

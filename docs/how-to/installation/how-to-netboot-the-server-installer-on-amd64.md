@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-netboot-the-server-installer-on-amd64)=
 # How to netboot the server installer on amd64
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/advanced-installation/how-to-netboot-the-server-installer-on-amd64).
+:::
+
 {term}`amd`64 systems boot in either UEFI or legacy {term}`BIOS` mode, and many systems can be configured to boot in either mode. The precise details depend on the system {term}`firmware <FW>`, but both modes usually support the "Preboot eXecution Environment" (PXE) specification, which allows the provisioning of a {term}`bootloader` over the network.
 
 ## Steps needed

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (managing-software)=
 # Managing your software
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/tutorial/learn-the-command-line/managing-software).
+:::
+
 If you are new to Ubuntu, you may be wondering what to do after installation. After all, Ubuntu is endlessly customizable according to your needs. There are two types of software found in Ubuntu: **Debian packages** (debs) and **snaps** -- we will focus mainly on debs in this tutorial!
 
 To help you get the most from your Ubuntu experience, this tutorial will walk you through managing the software on your Ubuntu machine. This tutorial can be completed using either Ubuntu Server or Ubuntu Desktop.

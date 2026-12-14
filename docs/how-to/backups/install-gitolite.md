@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-gitolite)=
 # How to set up Gitolite
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/backups/install-gitolite).
+:::
+
 {term}`Gitolite` allows you to setup git hosting on a central server, with fine-grained access control and many more powerful features.
 
 You can use your served repositories as `git remote` in the form of `git@yourserver:some/repo/path`.

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-databases)=
 # Introduction to databases
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/databases/).
+:::
+
 Ubuntu provides two popular database servers. They are
 [MySQL](https://www.mysql.com/) and [PostgreSQL](https://www.postgresql.org/).
 

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (iscsi-initiator-or-client)=
 # iSCSI initiator (or client)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/iscsi-initiator-or-client).
+:::
+
 
 >Wikipedia [iSCSI Definition](https://en.wikipedia.org/wiki/ISCSI):
 >

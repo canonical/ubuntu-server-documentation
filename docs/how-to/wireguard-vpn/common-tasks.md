@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (common-tasks-in-wireguard-vpn)=
 # Common tasks in WireGuard VPN
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/vpns/wireguard-vpn/common-tasks).
+:::
+
 Here are some common tasks and other useful tips that can help you in your WireGuard deployment.
 
 ## Controlling the WireGuard interface with systemd

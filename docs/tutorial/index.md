@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (tutorial)=
 # Ubuntu Server tutorial
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/tutorial/).
+:::
+
 This tutorial should be a good place to start learning about Ubuntu Server in
 general, how it works, and what it's capable of.
 

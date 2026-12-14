@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-postfix)=
 # Install and configure Postfix
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/mail-services/install-postfix).
+:::
+
 :::{note}
 This guide does not cover setting up Postfix *Virtual Domains*. For information on Virtual Domains and other advanced configurations see the references list at the end of this page.
 :::

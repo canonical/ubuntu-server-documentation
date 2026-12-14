@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (basic-workstation-authentication)=
 # How to set up basic workstation authentication
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/kerberos/basic-workstation-authentication).
+:::
+
 
 In this section we'll look at configuring a Linux system as a Kerberos client. This will allow access to any "Kerber-ised" services once a user has successfully logged into the system.
 

@@ -15,6 +15,10 @@ https://ubuntu.com/os/docs/latest/
 
 # Introduction to cloud-init
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/clouds/cloud-init).
+:::
+
 Managing and configuring cloud instances and servers can be a complex and
 time-consuming task. [Cloud-init](https://docs.cloud-init.io/en/latest/) is
 the industry-standard open source tool designed to automate getting systems up

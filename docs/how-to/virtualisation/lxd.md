@@ -16,6 +16,10 @@ https://ubuntu.com/os/docs/latest/
 # LXD containers and virtual machines
 <!-- vale Canonical.004-Canonical-product-names = YES -->
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/virtual-machines/lxd).
+:::
+
 [LXD](https://canonical.com/lxd) (pronounced lex-dee) is a modern, secure, and powerful system container and virtual machine manager.
 
 It provides a unified experience for running and managing full Linux systems inside containers or virtual machines. You can access it via the command line, its [built-in graphical user interface](https://canonical.com/lxd/docs/latest/howto/access_ui/), or a set of powerful [REST APIs](https://canonical.com/lxd/docs/latest/restapi_landing/). 

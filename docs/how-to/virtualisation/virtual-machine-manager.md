@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (virtual-machine-manager)=
 # Virtual Machine Manager
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/vm-tooling/virtual-machine-manager).
+:::
+
 The [Virtual Machine Manager](https://virt-manager.org/), through the `virt-manager` package, provides a graphical user interface (GUI) for managing local and remote virtual machines. In addition to the `virt-manager` utility itself, the package also contains a collection of other helpful tools like `virt-install`, `virt-clone` and `virt-viewer`.
 
 ## Install virt-manager

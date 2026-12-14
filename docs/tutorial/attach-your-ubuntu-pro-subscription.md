@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (attach-your-ubuntu-pro-subscription)=
 # Attach your Ubuntu Pro subscription
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/tutorial/install-ubuntu/attach-your-ubuntu-pro-subscription).
+:::
+
 Attaching the [Ubuntu Pro](https://ubuntu.com/pro) subscription to Ubuntu brings you the [enterprise lifecycle](https://ubuntu.com/about/release-cycle), including [Linux kernel livepatching](https://ubuntu.com/security/livepatch), access to [FIPS-validated packages](https://documentation.ubuntu.com/security/compliance/fips/), and [compliance with security profiles](https://ubuntu.com/security/security-standards) such as CIS or DISA-STIG. This is not required for Ubuntu Pro instances [through public clouds](https://ubuntu.com/cloud/public-cloud) such as [AWS](https://ubuntu.com/aws/pro), [Azure](https://ubuntu.com/azure/pro) or [GCP](https://ubuntu.com/gcp/pro), since these are automatically attached from launch.
 
 :::{note}

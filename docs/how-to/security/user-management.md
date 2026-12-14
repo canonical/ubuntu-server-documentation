@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (user-management)=
 # User management
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/user-management).
+:::
+
 User management is a critical part of maintaining a secure system. Ineffective user and privilege management often leads to a system being compromised. Therefore, it is important that you understand how to protect your server through simple and effective user account management techniques.
 
 ## Where is root?

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (explanation-data-and-storage)=
 # Data and storage
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/storage/).
+:::
+
 The following sections provide details on various topics related to storing, managing and accessing data.
 
 ## Data management

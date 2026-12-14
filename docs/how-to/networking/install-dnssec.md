@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-dnssec)=
 # Installing DNS Security Extensions (DNSSEC)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/dnssec/install-dnssec).
+:::
+
 DNSSEC is a set of security extensions to {term}`DNS` which allow DNS data to be verified for authenticity and integrity.
 
 This guide will show you how to enable DNSSEC for an existing zone in your BIND9 DNS server deployment, by serving additional records like `DS`, `DNSKEY` or `RRSIG` for signed zones.

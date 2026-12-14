@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-network-user-authentication-with-sssd)=
 # Introduction to network user authentication with SSSD
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/identity-management/intro-to-sssd).
+:::
+
 The [System Security Services Daemon (SSSD)](https://sssd.io/) is a collection of daemons that handle authentication, authorisation, and user and group information from a variety of network sources. It's a useful tool for administrators of Linux and UNIX-based systems, particularly if enterprise systems need to integrate with other directory, access control and authentication services. 
 
 ## Common deployment scenarios

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-postgresql)=
 # Install and configure PostgreSQL
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/databases/install-postgresql).
+:::
+
 [PostgreSQL](https://www.postgresql.org/) (commonly referred to as "{spellexception}`Postgres`") is an object-relational database system that has all the features of traditional commercial database systems, but with enhancements to be found in next-generation database management systems (DBMS).
 
 ## Install PostgreSQL

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (netboot-the-live-server-installer-on-ibm-power-ppc64el-with-petitboot)=
 # Netboot the live server installer on IBM Power (ppc64el) with Petitboot
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/advanced-installation/netboot-the-live-server-installer-on-ibm-power-ppc64el-with-petitboot).
+:::
+
 Open a terminal window on your workstation and make sure the `ipmitool` package is installed.
 
 Verify if you can reach the {term}`BMC` of the IBM Power system via `ipmitool` with a simple `ipmitool` call like:

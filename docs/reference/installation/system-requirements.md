@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (system-requirements)=
 # System requirements
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/reference/hardware/system-requirements).
+:::
+
 Ubuntu Server provides a flexible base for your solution that can run on a wide range of hardware, from small virtual machines to enterprise-scale computing.
 
 Hard requirements depend on the scenario, but they're generally constrained by the following recommended values.

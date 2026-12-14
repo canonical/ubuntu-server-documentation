@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (using-the-vpn-as-the-default-gateway)=
 # Using the VPN as the default gateway
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/vpns/wireguard-vpn/vpn-as-the-default-gateway).
+:::
+
 WireGuard can be set up to route all traffic through the VPN, and not just specific remote networks. There could be many reasons to do this, but mostly they are related to privacy.
 
 Here we will assume a scenario where the local network is considered to be "untrusted", and we want to leak as little information as possible about our behavior on the Internet. This could apply to the case of an airport, or a coffee shop, a conference, a hotel, or any other public network.

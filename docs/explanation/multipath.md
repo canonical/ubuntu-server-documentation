@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (explanation-multipath)=
 # Multipath
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/storage/multipath/).
+:::
+
 Device Mapper Multipathing (which we call "Multipath") allows you to create a single virtual device to aggregate different input/output (I/O) paths between server nodes and storage arrays.
 
 ## Introduction

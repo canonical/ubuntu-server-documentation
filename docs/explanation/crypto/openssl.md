@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (openssl)=
 # OpenSSL
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/cryptography/openssl).
+:::
+
 OpenSSL is probably the most well known cryptographic library, used by thousands of projects and applications.
 
 The OpenSSL configuration file is located at `/etc/ssl/openssl.cnf` and is used both by the library itself and the command-line tools included in the package. It is simple in structure, but quite complex in the details, and it won't be fully covered here. In particular, we will only cover the settings that control which cryptographic algorithms will be allowed by default.

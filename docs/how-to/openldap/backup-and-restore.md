@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (ldap-backup-and-restore)=
 # Backup and restore OpenLDAP
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/openldap/backup-and-restore).
+:::
+
 Once you have LDAP running the way you want, it is time to ensure you can save all your work and restore it as needed.
 
 What we need is a way to back up the directory database(s) -- specifically the configuration backend (`cn=config`) and the {term}`DIT` (`dc=example,dc=com`).

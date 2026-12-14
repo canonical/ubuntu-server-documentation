@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-bacula)=
 # How to install and configure Bacula
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/backups/install-bacula).
+:::
+
 [Bacula](https://www.bacula.org/) is a backup management tool that enables you to backup, restore, and verify data across your network. There are Bacula clients for Linux, Windows, and Mac OS X -- making it a cross-platform and network-wide solution.
 
 ## Bacula components

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (about-web-servers)=
 # About web servers
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/servers/web-services/about-web-servers).
+:::
+
 The primary function of a **web server** is to store, process and deliver **web pages** to clients. The clients communicate with the server by sending {term}`HTTP` requests.
 
 Clients, mostly via **web browsers**, request specific resources and the server responds with the content of that resource (or an error message). The response is usually a web page in the form of {term}`HTML` documents -- which may include images, style sheets, scripts, and text.

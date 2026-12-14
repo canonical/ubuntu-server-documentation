@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (the-rid-idmap-backend)=
 # The RID IDMap backend
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/windows-integration/active-directory/the-rid-idmap-backend).
+:::
+
 The {manpage}`idmap_rid(8)` IDMap backend provides an algorithmic mapping between Linux UIDs/{term}`GIDs <GID>` and Active Directory SIDs. That means that a given SID will always map to the same UID/GID, and vice-versa, within the same domain.
 
 To use this backend, we have to choose two or more ID ranges:

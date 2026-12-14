@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (kernel-crash-dump)=
 # Kernel crash dump
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/performance/debugging/kernel-crash-dump).
+:::
+
 A 'kernel crash dump' refers to a portion of the contents of volatile memory (RAM) that is copied to disk whenever the execution of the kernel is disrupted. The following events can cause a kernel disruption:
 
 - Kernel panic

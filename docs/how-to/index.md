@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to)=
 # Ubuntu Server how-to guides
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/).
+:::
+
 If you have a specific goal, but are already familiar with Ubuntu Server, our how-to guides have more in-depth detail than our tutorials and can be applied to a broader set of applications. They'll help you achieve an end result but may require you to understand and adapt the steps to fit your specific requirements.
 
 ## Server installation

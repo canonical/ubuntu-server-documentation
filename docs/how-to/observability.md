@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-observability)=
 # Observability
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/performance/observability/).
+:::
+
 In Ubuntu, it is recommended to use the [Canonical Observability Stack](https://documentation.ubuntu.com/observability/track-2/) to monitor your infrastructure. For more information, see the following links:
 
 * [How to migrate from LMA to COS Lite](https://documentation.ubuntu.com/observability/track-2/how-to/migrate-lma-to-cos-lite/)

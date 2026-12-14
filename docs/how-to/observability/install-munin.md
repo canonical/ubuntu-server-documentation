@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-munin)=
 # How to install and configure Munin
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/performance/observability/install-munin).
+:::
+
 The monitoring of essential servers and services is an important part of system administration. This guide will show you how to set up [Munin](https://munin-monitoring.org/) for performance monitoring.
 
 In this example, we will use two servers with {term}`hostnames <hostname>`: **`server01`** and **`server02`**. 

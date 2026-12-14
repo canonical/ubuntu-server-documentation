@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (about-rock-images)=
 # About rock images
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/virtualization/containers/about-rock-images).
+:::
+
 A rock is an [Ubuntu-based container image](https://ubuntu.com/containers/rockcraft/docs/latest/explanation/rocks/). Rocks are [OCI-compliant](https://opencontainers.org/) and thus compatible with all popular container management tools (such as {term}`Docker` and Kubernetes) and container registries (such as Docker Hub and Amazon ECR). They are built to be secure and stable by design.
 
 Rocks are [created using Rockcraft](https://ubuntu.com/containers/rockcraft/docs/latest/explanation/rockcraft/), which in turn [uses Chisel](https://ubuntu.com/containers/rockcraft/docs/latest/explanation/chisel/) to extract the relevant parts of Debian packages needed to form a minimal container image. By keeping rocks small and specific, their exposure to vulnerabilities is minimized.

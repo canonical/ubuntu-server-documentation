@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (interactive-live-server-installation-on-ibm-z-vm-s390x)=
 # Interactive live server installation on IBM z/VM (s390x)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/advanced-installation/interactive-live-server-installation-on-ibm-z-vm-s390x).
+:::
+
 Doing an interactive (manual) live installation as described here - meaning without specifying a parmfile - has been supported in Ubuntu Server since LTS 20.04.5 ('Focal').
 
 The following guide assumes that a z/VM guest has been defined, and that it is able to either reach the public `cdimage.ubuntu.com` server or an internal FTP or HTTP server that hosts an Ubuntu Server 20.04 installer image, like this [20.04 (a.k.a. Focal) daily live image](http://cdimage.ubuntu.com/ubuntu/releases/20.04.5/release/ubuntu-20.04.5-live-server-s390x.iso)

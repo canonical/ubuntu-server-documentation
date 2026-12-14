@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (cli-in-depth)=
 # The command line in depth
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/tutorial/learn-the-command-line/cli-in-depth).
+:::
+
 In {ref}`welcome-to-the-terminal`, we learned how to navigate the filesystem, work with files and directories, and manage permissions on the command line. Now we'll go deeper into how to handle data flowing between programs, how to redirect that data to files and other programs, and how **shell variables** and **expansion** make our commands *even more* powerful.
 
 If you are re-using a virtual machine from a different tutorial, skip directly to {ref}`cli-standard-streams`.

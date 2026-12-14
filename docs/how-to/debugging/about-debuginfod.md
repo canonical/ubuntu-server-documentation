@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (about-debuginfod)=
 # About debuginfod
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/performance/debugging/about-debuginfod).
+:::
+
 [`debuginfod`](https://sourceware.org/elfutils/Debuginfod.html) is a service for software developers. It helps with diagnosing issues in software and centralises the storage of debug symbols, source code, etc.
 
 One of the main advantages to `debuginfod` is that debugging information can be retrieved on-demand for packages shipped with Ubuntu without the need to {ref}`manually install <debug-symbol-packages>` the debug symbol packages.
