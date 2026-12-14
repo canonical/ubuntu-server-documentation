@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (perf-tune-cpupower)=
 # The cpupower tool
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/performance/optimization/the-cpupower-tool).
+:::
+
 :::{note}
 System tuning tools are either about better understanding the system's
 performance, or applying such knowledge to improve it. See our common

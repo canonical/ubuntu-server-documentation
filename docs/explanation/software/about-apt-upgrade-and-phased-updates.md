@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (about-apt-upgrade-and-phased-updates)=
 # About apt upgrade and phased updates
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/software/updates/about-apt-upgrade-and-phased-updates).
+:::
+
 
 You may have noticed recently that updating your system with `apt upgrade` sometimes produces a weird message about packages being kept back...like this one:
 

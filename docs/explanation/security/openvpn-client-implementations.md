@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (openvpn-client-implementations)=
 # OpenVPN client implementations
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/vpns/openvpn-client-implementations).
+:::
+
 Ubuntu Server can be the platform for an {ref}`OpenVPN server<install-openvpn>`,
 but clients might need a GUI for Desktop usage or need to operate from other
 operating systems.

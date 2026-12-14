@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (config-managers)=
 # Configuration managers
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/software/configuration-and-sources/config-managers).
+:::
+
 There are several configuration management tools that can help manage IT
 infrastructure, typically through automating configuration and deployment
 processes. Some popular options are Ansible and Puppet.

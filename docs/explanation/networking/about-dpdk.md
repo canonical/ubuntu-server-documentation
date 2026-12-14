@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (about-dpdk)=
 # About DPDK
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/networking/about-dpdk).
+:::
+
 
 The Data Plane Development Kit (DPDK) is a set of libraries and drivers for fast packet processing, which runs mostly in Linux user-land. This set of libraries provides the so-called "Environment Abstraction Layer" ({term}`EAL`). The EAL hides the details of the environment and provides a standard programming interface. Common use cases are around special solutions, such as network function virtualisation and advanced high-throughput network switching. 
 

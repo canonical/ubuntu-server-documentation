@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (configuring-multipath)=
 # Multipath configuration options and overview
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/storage/multipath/configuring-multipath).
+:::
+
 It is recommended that you first read the [device mapper multipathing introduction](introduction-to-multipath) if you are unfamiliar with the concepts and terms. For consistency, we refer to device mapper multipathing as **multipath**.
 
 Multipath usually works out-of-the-box with most common storage. This doesn't mean the default configuration variables should be used in production: they don't treat important parameters your storage might need.

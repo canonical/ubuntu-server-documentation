@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (qemu-microvm)=
 # QEMU microvm
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/virtualization/virtual-machines/qemu-microvm).
+:::
+
 QEMU microvm is a special case of virtual machine (VMs), designed to be
 optimized for initialization speed and minimal resource use.
 

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (about-dhcp)=
 # About DHCP
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/networking/about-dhcp).
+:::
+
 The Dynamic Host Configuration Protocol (DHCP) is a network service that enables host computers to be automatically assigned settings from a server as opposed to manually configuring each network host. Computers configured to be DHCP clients have no control over the settings they receive from the DHCP server, and the configuration is transparent to the computer's user.
 
 The most common settings provided by a DHCP server to DHCP clients include:

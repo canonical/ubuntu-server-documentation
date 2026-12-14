@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (third-party-repository-usage)=
 # Third party repository usage
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/software/configuration-and-sources/third-party-repository-usage).
+:::
+
 Ubuntu is an operating system with thousands of packages and snaps available to its users, but it is humanly (and sometimes technically!) impossible to make all software out there available in the official repositories. There are situations where you may want to install a package that is not maintained by Ubuntu, but *is* maintained by a third party entity.
 
 ## Why **not** use third party software?

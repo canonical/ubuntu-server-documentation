@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (live-migration)=
 # Live migration with libvirt/QEMU
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/virtualization/virtual-machines/live-migration).
+:::
+
 Live migration with QEMU and libvirt is the process of moving a running virtual machine from one physical server to another with near-zero downtime.
 
 During this process:

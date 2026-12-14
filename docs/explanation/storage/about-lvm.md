@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (about-lvm)=
 # About Logical Volume Management (LVM)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/storage/about-lvm).
+:::
+
 [Logical Volume Management](https://en.wikipedia.org/wiki/Logical_volume_management), or LVM, provides a method of allocating and managing space on mass-storage devices that is more advanced and flexible than the traditional method of partitioning storage volumes.
 
 To find out how to set up LVM in Ubuntu, {ref}`refer to this guide <manage-logical-volumes>`, which will also show you how to resize and move partitions, and how to create snapshots.

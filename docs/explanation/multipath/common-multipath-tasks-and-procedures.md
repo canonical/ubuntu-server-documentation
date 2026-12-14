@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (common-multipath-tasks-and-procedures)=
 # Common tasks and procedures
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/storage/multipath/common-multipath-tasks-and-procedures).
+:::
+
 This section shows examples of common configuration procedures and tasks. Before moving on with this section it's a good idea to read or be familiar with the topics in these pages:
 
 1. {ref}`Introduction to device mapper multipathing <introduction-to-multipath>`

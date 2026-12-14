@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (certificates)=
 # About certificates
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/explanation/security/certificates/about-certificates).
+:::
+
 One of the most common forms of cryptography today is **public-key** cryptography. Public-key cryptography uses a **public key** and a **private key**. The system works by encrypting information using the public key. The information can then only be decrypted using the private key.
 
 A common use for public-key cryptography is encrypting application traffic using a Secure Socket Layer (SSL) or Transport Layer Security (TLS) connection. One example: configuring Apache to provide {term}`HTTPS`, the {term}`HTTP` protocol over SSL/TLS. This allows a way to encrypt traffic using a protocol that does not itself provide encryption.
