@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (introduction-to-ebpf)=
 # Introduction to eBPF
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/performance/debugging/ebpf).
+:::
+
 [eBPF](https://ebpf.io/) is a powerful tool for server and system
 administrators, often described as a lightweight, sandboxed virtual
 machine within the kernel. It is commonly used for performance monitoring,

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (docker-for-system-admins)=
 # Docker for system admins
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/containers/docker-for-system-admins).
+:::
+
 We are going to explore set-ups for configuring storage, networking, and logging in the subsequent sections. This will also help you get familiarized with Docker command line interface (CLI).
 
 ## Installation

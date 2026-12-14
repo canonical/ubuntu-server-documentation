@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (join-a-forest-with-the-autorid-backend)=
 # Join a forest with the autorid backend
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/active-directory/join-a-forest-with-the-autorid-backend).
+:::
+
 Joining a more complex Active Directory forest with the autorid backend is very similar to the rid backend. The only difference is in the idmap configuration in `/etc/samba/smb.conf`:
 
 ```ini

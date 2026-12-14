@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (skopeo)=
 # Skopeo for system admins
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/containers/skopeo).
+:::
+
 [Skopeo](https://github.com/containers/skopeo) works with container images and image registries. It needs no daemon and no root privileges. You can inspect a remote image before you deploy it, copy images between registries or into local storage, mirror whole repositories, and delete images from a registry.
 
 ## Install Skopeo
