@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (two-factor-authentication-with-u2f-or-fido)=
 # Two factor authentication with U2F/FIDO
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/ssh/two-factor-authentication-with-u2f-or-fido).
+:::
+
 OpenSSH 8.2 has added [support for U2F/FIDO hardware authentication devices](https://www.openssh.org/txt/release-8.2). These devices are used to provide an extra layer of security on top of the existing key-based authentication, as the hardware token needs to be present to finish the authentication.
 
 It's very simple to use and setup. The only extra step is to generate a new keypair that can be used with the hardware device. For that, there are two key types that can be used: `ecdsa-sk` and `ed25519-sk`. The former has broader hardware support, while the latter might need a more recent device.

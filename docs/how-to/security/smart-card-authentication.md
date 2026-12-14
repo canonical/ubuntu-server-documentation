@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (smart-card-authentication)=
 # Smart card authentication
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/authentication/smart-card-authentication).
+:::
+
 One of the most popular uses for smart cards is to control access to computer systems. The owner must physically *have* the smart card, and they must know the PIN to unlock it. This provides a higher degree of security than single-factor authentication (such as just using a password). In this page, we describe how to enable smart card authentication on Ubuntu.
 
 :::{note}

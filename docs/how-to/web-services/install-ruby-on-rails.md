@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-ruby-on-rails)=
 # How to install and configure Ruby on Rails
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/web-services/install-ruby-on-rails).
+:::
+
 [Ruby on Rails](https://rubyonrails.org/) is an open source web framework for developing database-backed web applications. It is optimized for sustainable productivity of the programmer since it lets the programmer to write code by favoring convention over configuration. This guide explains how to install and configure Ruby on Rails for an Ubuntu system with Apache2 and MySQL.
 
 ## Prerequisites

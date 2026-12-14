@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-a-kerberos-server)=
 # How to install a Kerberos server
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/kerberos/install-a-kerberos-server).
+:::
+
 For this discussion, we will create an MIT Kerberos domain with the following features (edit them to fit your needs):
 
 - **Realm**: `EXAMPLE.COM`

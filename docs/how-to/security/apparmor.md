@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (apparmor)=
 # AppArmor
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/apparmor).
+:::
+
 [AppArmor](https://apparmor.net/) is an easy-to-use Linux Security Module implementation that restricts applications' capabilities and permissions with **profiles** that are set per-program. It provides mandatory access control (MAC) to supplement the more traditional UNIX model of discretionary access control ({term}`DAC`).
 
 In Ubuntu, AppArmor is installed and loaded by default -- you can check this by running `aa-status`.

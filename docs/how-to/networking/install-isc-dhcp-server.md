@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-isc-dhcp-server)=
 # How to install and configure isc-dhcp-server
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/networking/dhcp/install-isc-dhcp-server).
+:::
+
 :::{warning}
 The `isc-dhcp-server` package is deprecated and unsupported since Ubuntu 24.04 LTS. It is no longer supported by its vendor. Please use [Kea](https://www.isc.org/kea/) or [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) instead.
 :::

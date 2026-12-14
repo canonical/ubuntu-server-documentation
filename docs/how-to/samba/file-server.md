@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (samba-file-server)=
 # Set up Samba as a file server
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/samba/file-server).
+:::
+
 One of the most common ways to network Ubuntu and Windows computers is to configure Samba as a *file server*. It can be set up to share files with Windows clients, as we'll see in this section. 
 
 The server will be configured to share files with any client on the network without prompting for a password. If your environment requires stricter Access Controls see {ref}`Share Access Control <share-access-controls>`.

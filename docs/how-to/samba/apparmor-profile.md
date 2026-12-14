@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (samba-apparmor-profile)=
 # Create a Samba AppArmor profile
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/samba/apparmor-profile).
+:::
+
 Ubuntu comes with the AppArmor security module, which provides mandatory access controls. The default AppArmor profile for Samba may need to be adapted to your configuration. More details on using AppArmor can be found in the {ref}`AppArmor guide <apparmor>`.
 
 There are default AppArmor profiles for `/usr/sbin/smbd` and `/usr/sbin/nmbd`, the Samba daemon binaries, as part of the `apparmor-profiles` package. 

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (ldap-users-and-groups)=
 # How to set up LDAP users and groups
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/openldap/users-and-groups).
+:::
+
 
 Once you {ref}`have a working LDAP server <install-openldap>`, you will need to install libraries on the client that know how and when to contact it.
 On Ubuntu, this can be done with {ref}`nslcd <ldap-client>` or {ref}`SSSD <introduction-to-network-user-authentication-with-sssd>`.

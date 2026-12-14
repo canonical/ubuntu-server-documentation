@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (smart-card-authentication-with-ssh)=
 # Smart card authentication with SSH
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/authentication/smart-card-authentication-with-ssh).
+:::
+
 One of the authentication methods supported by the SSH protocol is public key authentication. A public key is copied to the SSH server where it is stored and marked as authorized. The owner of the corresponding private key in the smart card can then SSH login to the server.
 
 We will use `opensc-pkcs11` on the client to access the smart card drivers, and we will copy the public key from the smart card to the SSH server to make the authentication work.

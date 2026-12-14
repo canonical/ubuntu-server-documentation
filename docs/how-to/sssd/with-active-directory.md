@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (sssd-with-active-directory)=
 # How to set up SSSD with Active Directory
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/sssd/with-active-directory).
+:::
+
 This section describes the use of SSSD to authenticate user logins against an Active Directory via using SSSD's "ad" provider. At the end, Active Directory users will be able to log in on the host using their AD credentials. Group membership will also be maintained.
 
 ## Group Policies for Ubuntu

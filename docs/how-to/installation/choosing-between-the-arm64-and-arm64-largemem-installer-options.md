@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (choosing-between-the-arm64-and-arm64-largemem-installer-options)=
 # Choose between the arm64 and arm64+largemem installer options
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/advanced-installation/choosing-between-the-arm64-and-arm64-largemem-installer-options).
+:::
+
 From 22.04.4 onward, Ubuntu will provide both 4k and 64k page size kernel ISOs for ARM servers.
 
 The default **arm64** ISO will still use a 4k page size kernel, while the new 64k page size kernel ISO is named **arm64+largemem**.

@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (wireguard-vpn-peer-to-site)=
 # WireGuard VPN peer-to-site
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/vpns/wireguard-vpn/peer-to-site).
+:::
+
 
 To help understand the WireGuard concepts, we will show some practical setups that hopefully match many scenarios out there.
 

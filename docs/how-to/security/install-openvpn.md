@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-openvpn)=
 # How to install and use OpenVPN
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/vpns/install-openvpn).
+:::
+
 OpenVPN is a flexible, reliable and secure Virtual Private Networking (VPN) solution. It belongs to the family of SSL/TLS VPN stacks (different from IPsec VPNs). This chapter will show how to install and configure OpenVPN to create a VPN.
 
 ## Install the server

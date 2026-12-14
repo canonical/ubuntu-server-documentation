@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (configure-service-principals)=
 # How to configure Kerberos service principals
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/kerberos/configure-service-principals).
+:::
+
 
 The specific steps to enable Kerberos for a service can vary, but in general both of the following are needed:
 

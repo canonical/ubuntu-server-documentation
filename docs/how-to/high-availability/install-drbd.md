@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-drbd)=
 # Distributed Replicated Block Device (DRBD)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/high-availability/install-drbd).
+:::
+
 Distributed Replicated Block Device (DRBD) mirrors block devices between multiple hosts. The replication is transparent to other applications on the host systems. Any block device hard disks, partitions, RAID devices, logical volumes, etc can be mirrored.
 
 ## Install DRBD

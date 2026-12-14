@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (nt4-domain-controller-legacy)=
 # NT4 domain controller (legacy)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/samba/nt4-domain-controller-legacy).
+:::
+
 :::{note}
 This section is flagged as *legacy* because nowadays, Samba can be deployed in full Active Directory domain controller mode, and the old-style NT4 Primary Domain Controller is deprecated.
 :::

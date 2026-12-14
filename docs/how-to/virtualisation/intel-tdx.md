@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (intel-tdx)=
 # Confidential Computing with Intel Trust Domain Extensions (TDX)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/vm-tooling/intel-tdx).
+:::
+
 [Intel TDX](https://www.intel.com/content/www/us/en/developer/tools/trust-domain-extensions/overview.html) is a Confidential Computing technology. It deploys hardware-isolated Virtual Machines (VMs) called Trust Domains (TDs), and protects them from a broad range of software attacks by isolating them from the Virtual Machine Manager (VMM), hypervisor, and other non-TD software on the host platform. This enhances a platform user's control of data security and IP protection. It also enhances a Cloud Service Providers' (CSP) ability to provide managed cloud services without exposing tenant data to adversaries.
 
 Ubuntu supports Intel TDX for both host and guest operating systems. Guest support is available from Ubuntu 24.04 LTS onwards, while host support begins with Ubuntu 25.10.

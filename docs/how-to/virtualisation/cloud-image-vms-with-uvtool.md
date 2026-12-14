@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (cloud-image-vms-with-uvtool)=
 # Create cloud image VMs with UVtool
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/virtual-machines/cloud-image-vms-with-uvtool).
+:::
+
 With Ubuntu being one of the most popular operating systems on many cloud platforms, the availability of stable and secure cloud images has become very important. Since Ubuntu 12.04 LTS, the use of cloud images outside of a cloud infrastructure has been improved so that it is now possible to use those images to create a virtual machine without needing a complete installation.
 
 ## Creating virtual machines using `uvtool`

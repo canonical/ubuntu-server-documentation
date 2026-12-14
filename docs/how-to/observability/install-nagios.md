@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-nagios)=
 # How to install and configure Nagios Core 4
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/performance/observability/install-nagios).
+:::
+
 The monitoring of essential servers and services is an important part of system administration. This guide walks through how to install and configure Nagios Core 4 for availability monitoring.
 
 ## Installation

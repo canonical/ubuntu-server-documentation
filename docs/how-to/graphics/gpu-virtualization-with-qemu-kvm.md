@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (gpu-virtualization-with-qemu-kvm)=
 # GPU virtualisation with QEMU/KVM
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/gpu-virtualization-with-qemu-kvm).
+:::
+
 ## Graphics
 
 Graphics for QEMU/KVM always comes in two pieces: a {term}`frontend` and a backend.

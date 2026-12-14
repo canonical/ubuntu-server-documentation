@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (how-to-start-a-live-server-installation-on-ibm-power-ppc64el-with-a-virtual-cd-rom-and-petitboot)=
 # How to start a live server installation on IBM Power (ppc64el) with a virtual CD-ROM and Petitboot
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/installation/advanced-installation/how-to-start-a-live-server-installation-on-ibm-power-ppc64el-with-a-virtual-cd-rom-and-petitboot).
+:::
+
 :::{note}
 Not all IBM Power machines come with the capability of installing via a virtual CD-ROM! However, it is also possible to {ref}`boot the installer over the network <netboot-the-live-server-installer-on-ibm-power-ppc64el-with-petitboot>`.
 :::

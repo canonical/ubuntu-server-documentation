@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-nfs)=
 # Network File System (NFS)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/networking/sharing/install-nfs).
+:::
+
 NFS allows a system to share directories and files with others over a network. By using NFS, users and programs can access files on remote systems almost as if they were local files.
 
 Some of the most notable benefits that NFS can provide are:

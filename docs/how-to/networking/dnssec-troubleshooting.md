@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (dnssec-troubleshooting)=
 # Basic DNSSEC troubleshooting
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/security/dnssec/dnssec-troubleshooting).
+:::
+
 Some of the troubleshooting tips that will be shown here are focused on the BIND9 {term}`DNS` server and its tools, but the general principle applies to {term}`DNSSEC` in all implementations.
 
 ## Handy "bad" and "good" DNSSEC domains

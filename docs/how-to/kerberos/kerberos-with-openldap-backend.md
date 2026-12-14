@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (kerberos-with-openldap-backend)=
 # How to set up Kerberos with OpenLDAP backend
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/kerberos/kerberos-with-openldap-backend).
+:::
+
 Kerberos supports a few different database backends. The default one (which we have used in our other Kerberos guides so far) is called `db2`. The [DB types documentation](https://web.mit.edu/kerberos/krb5-latest/doc/admin/dbtypes.html) shows all the options, one of which is LDAP.
 
 ## Why use LDAP?

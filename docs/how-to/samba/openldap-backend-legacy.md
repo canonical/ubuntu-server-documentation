@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (openldap-backend-legacy)=
 # OpenLDAP backend (legacy)
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/windows-integration/samba/openldap-backend-legacy).
+:::
+
 :::{note}
 This section is flagged as *legacy* because nowadays, Samba 4 is best integrated with its own LDAP server in Active Directory mode. Integrating Samba with LDAP as described here covers the NT4 mode, which has been deprecated for many years.
 :::

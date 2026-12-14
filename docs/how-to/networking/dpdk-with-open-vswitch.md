@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (dpdk-with-open-vswitch)=
 # How to use Open vSwitch with DPDK
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/networking/network-tools/dpdk-with-open-vswitch).
+:::
+
 
 Since {ref}`DPDK is just a library <about-dpdk>`, it doesn't do a lot on its own so it depends on emerging projects making use of it. One consumer of the library that is already part of Ubuntu is Open vSwitch with DPDK (OvS-DPDK) support in the package `openvswitch-switch-dpdk`.
 

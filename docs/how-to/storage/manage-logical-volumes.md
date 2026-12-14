@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (manage-logical-volumes)=
 # How to manage logical volumes
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/storage/manage-logical-volumes).
+:::
+
 The Ubuntu Server installer has the ability to set up and install to LVM partitions, and this is the supported way of doing so. If you would like to know more about any of the topics in this page, refer to our {ref}`explanation of logical volume management (LVM) <about-lvm>`.
 
 ## Create the physical volume

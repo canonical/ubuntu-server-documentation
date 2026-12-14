@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-nginx)=
 # How to install nginx
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/web-services/install-nginx).
+:::
+
 The nginx HTTP server is a powerful alternative to {ref}`Apache <install-apache2>`. In this guide, we will demonstrate how to install and use nginx for web services.
 
 ## Install nginx

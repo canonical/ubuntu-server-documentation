@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (use-nagios-with-munin)=
 # How to use Nagios with Munin
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/performance/observability/use-nagios-with-munin).
+:::
+
 :::{note}
 Nagios Core 3 has been deprecated and is now replaced by Nagios Core 4. The `nagios3` package was last supported in Bionic, so subsequent releases should use `nagios4` instead.
 :::

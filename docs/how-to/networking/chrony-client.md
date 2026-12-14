@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (chrony-client)=
 # Synchronize time using chrony
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/networking/time/chrony-client).
+:::
+
 Ubuntu uses `chrony` for synchronizing time, which is installed by default as of Ubuntu 25.10. You can optionally use `timedatectl`/`timesyncd` to {ref}`synchronize time using systemd <timedatectl-and-timesyncd>`.
 
 ## Check status of `chrony` client

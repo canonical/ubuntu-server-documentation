@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (report-a-bug)=
 # How to report a bug in Ubuntu Server
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/software/packages/report-a-bug).
+:::
+
 The Ubuntu project, including Ubuntu Server, [uses Launchpad](https://launchpad.net/) as its bug tracker. To file a bug, you will first need to create a Launchpad account.
 
 ## Report bugs with `apport-cli`

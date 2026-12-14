@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (troubleshooting-sssd)=
 # Troubleshooting SSSD
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/sssd/troubleshooting).
+:::
+
 
 Here are some tips to help troubleshoot SSSD.
 

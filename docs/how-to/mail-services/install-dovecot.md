@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-dovecot)=
 # Install and configure Dovecot
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/mail-services/install-dovecot).
+:::
+
 ## Install Dovecot
 
 To install a basic Dovecot server with common POP3 and IMAP functions, run the following command:

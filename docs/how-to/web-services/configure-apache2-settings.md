@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (configure-apache2-settings)=
 # How to configure Apache2 settings
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/web-services/configure-apache2-settings).
+:::
+
 After you have {ref}`installed Apache2 <install-apache2>`, you will likely need to configure it. In this explanatory guide, we will explain the Apache2 server essential configuration parameters.
 
 ## Basic directives

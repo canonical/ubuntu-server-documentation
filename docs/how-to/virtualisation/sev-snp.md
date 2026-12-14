@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (sev-snp)=
 # Confidential Computing with AMD
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/vm-tooling/sev-snp).
+:::
+
 AMD offers a suite of security features designed to protect virtual machine workloads from unauthorized access by the host operating system and hypervisor. These technologies form a progression of capabilities, with each building upon previous generations:
 
 - {term}`AMD-SME`: **AMD Secure Memory Encryption (SME)** is the foundation, providing transparent encryption of physical memory for both the host OS and guest VMs. It protects against physical attacks on memory but doesn't prevent the hypervisor from accessing VM memory contents.

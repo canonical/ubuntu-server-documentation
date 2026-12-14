@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (set-up-secondary-kdc)=
 # How to set up secondary KDC
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/kerberos/set-up-secondary-kdc).
+:::
+
 Once you have one Key Distribution Center (KDC) on your network, it is good practice to have a secondary KDC in case the primary becomes unavailable. 
 
 Also, if you have Kerberos clients that are on different networks (possibly separated by routers using NAT), it is wise to place a secondary KDC in each of those networks.

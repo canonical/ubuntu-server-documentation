@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (sssd-with-ldap-and-kerberos)=
 # How to set up SSSD with LDAP and Kerberos
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/identity-management/sssd/with-ldap-and-kerberos).
+:::
+
 With SSSD we can create a setup that is very similar to Active Directory in terms of the technologies used: using LDAP for users and groups, and Kerberos for authentication.
 
 ## Prerequisites and assumptions

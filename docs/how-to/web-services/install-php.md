@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (install-php)=
 # How to install and configure PHP
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/servers/web-services/install-php).
+:::
+
 [PHP](https://www.php.net/) is a general-purpose scripting language well-suited for Web development since PHP scripts can be embedded into {term}`HTML`. This guide explains how to install and configure PHP in an Ubuntu System with Apache2 and MySQL.
 
 ## Prerequisites

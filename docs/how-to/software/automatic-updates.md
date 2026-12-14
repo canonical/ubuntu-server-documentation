@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (automatic-updates)=
 # Automatic updates
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/software/updates/automatic-updates).
+:::
+
 Ubuntu will apply security updates automatically, without user interaction. This is done via the `unattended-upgrades` package, which is installed by default.
 
 But as the name suggests, it can apply other types of updates, and with interesting options alongside. For example:

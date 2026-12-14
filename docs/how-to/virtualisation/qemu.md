@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (qemu)=
 # QEMU
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/how-to/virtualization/virtual-machines/qemu).
+:::
+
 ```{include} notices/qemu-user-group-notice.txt
 
 ```
