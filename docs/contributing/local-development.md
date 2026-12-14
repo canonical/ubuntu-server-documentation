@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (local-development)=
 # Local development
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/contributing/local-development).
+:::
+
 This page outlines the different ways in which you can contribute to the Server
 documentation. Please take the time to become familiar with the contents of this
 page before you begin contributing.

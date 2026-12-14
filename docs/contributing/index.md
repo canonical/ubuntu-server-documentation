@@ -14,6 +14,10 @@ https://ubuntu.com/os/docs/latest/
 (contribute)=
 # Contribute to this documentation
 
+:::{important}
+This page will be moved to its new home in the Ubuntu OS documentation in early 2027. Please update your bookmark to point to the [new version of this page](https://ubuntu.com/os/docs/latest/contributing/).
+:::
+
 Contributing to documentation can be a fantastic way to get started as a
 contributor to open source projects, no matter your level of experience!
 
